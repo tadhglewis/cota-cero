@@ -1,0 +1,122 @@
+﻿
+> urban-descent@0.1.0 test
+> node tests/run.mjs
+
+PASS browser modules import and share a valid scene builder
+PASS district pack matches street graph, building footprints and terrain
+PASS Cerro Cárcel follows the real descent to the fountain
+PASS Cerro Alegre connects the real stairs of Templeman, Gálvez and Fischer to Sotomayor
+PASS keyboard, pad, touch, mouse, countdown and cancellation
+PASS custom layouts and editor capture
+PASS binding swaps and invalid save recovery
+PASS barriers cover both sides at every station
+PASS mapped and generated walls have clearance along the run
+PASS Cerro Cárcel leaves mapped interiors clear, including the corners of infill houses
+PASS splits and finish interpolate between ticks and repeat exactly
+PASS every ramp has a usable speed interval
+PASS a committed pilot can clear the full course cleanly
+PASS fast stairs line gains time at 195 m
+PASS fast stairs line gains time at 1279 m
+PASS fast cut line gains time at 477 m
+PASS fast cut line gains time at 510 m
+PASS fast cut line gains time at 591 m
+PASS fast cut line gains time at 628 m
+PASS fast cut line gains time at 989 m
+PASS fast wall line gains time at 1308 m
+PASS square impact, rolling recovery and preservation of time
+PASS grazing contact sheds speed and keeps the bike upright
+PASS pole front is solid at racing speed
+PASS van front is solid at racing speed
+PASS car front is solid at racing speed
+PASS Cerro Cárcel captures and decodes a full 60 Hz reference lap
+PASS damaged recording cannot silently outrun its clock
+PASS medal times, splits and settings survive a reload
+PASS a ghost remains available in memory if local storage fails
+PASS crashes cost time and a ghost snaps back on the recovery tick
+PASS style does not change the race clock
+PASS the small stair whip and full tailwhip survive a ghost save
+PASS ghost riders drive their own times and the field ranks correctly
+PASS Cerro Cárcel official ties share places, thresholds and split colours at the posted millisecond
+PASS Cerro Cárcel a sub-millisecond tie leaves the earlier recording in place
+PASS Cerro Cárcel individual sectors isolate the loss and offer a single practice gate
+PASS every rolling start finishes, without replacing a full-run record
+PASS kerb, hut, obstacle and deck clearances match the 3D road
+PASS both pilots can ride out of a reset before and after every hazard
+PASS every shortcut rewards accuracy and punishes steering errors
+PASS Cerro Cárcel has continuous road and a clear lane
+PASS Cerro Cárcel is rideable with player inputs at 120 Hz
+PASS barriers cover both sides at every station
+PASS mapped and generated walls have clearance along the run
+PASS Cerro Alegre leaves mapped interiors clear, including the corners of infill houses
+PASS splits and finish interpolate between ticks and repeat exactly
+PASS every ramp has a usable speed interval
+PASS a committed pilot can clear the full course cleanly
+PASS fast stairs line gains time at 196 m
+PASS fast stairs line gains time at 543 m
+PASS fast cut line gains time at 313 m
+PASS fast cut line gains time at 660 m
+PASS fast cut line gains time at 858 m
+PASS fast wall line gains time at 571 m
+PASS square impact, rolling recovery and preservation of time
+PASS grazing contact sheds speed and keeps the bike upright
+PASS pole front is solid at racing speed
+PASS van front is solid at racing speed
+PASS car front is solid at racing speed
+PASS Cerro Alegre captures and decodes a full 60 Hz reference lap
+PASS damaged recording cannot silently outrun its clock
+PASS medal times, splits and settings survive a reload
+PASS a ghost remains available in memory if local storage fails
+PASS crashes cost time and a ghost snaps back on the recovery tick
+PASS style does not change the race clock
+PASS the small stair whip and full tailwhip survive a ghost save
+PASS ghost riders drive their own times and the field ranks correctly
+PASS Cerro Alegre official ties share places, thresholds and split colours at the posted millisecond
+PASS Cerro Alegre a sub-millisecond tie leaves the earlier recording in place
+PASS Cerro Alegre individual sectors isolate the loss and offer a single practice gate
+PASS every rolling start finishes, without replacing a full-run record
+PASS kerb, hut, obstacle and deck clearances match the 3D road
+PASS both pilots can ride out of a reset before and after every hazard
+PASS every shortcut rewards accuracy and punishes steering errors
+PASS Cerro Alegre has continuous road and a clear lane
+PASS Cerro Alegre is rideable with player inputs at 120 Hz
+PASS bus approach and landing recover without a repeated shortfall
+PASS clear a parked vehicle on centre and recover on the landing past a gap
+PASS a repeat collision restarts nearer the same vehicle and clear of its body
+PASS normal speed and abrupt obstructions determine wall severity
+PASS the daily clock uses Valparaíso midnight in summer and winter
+PASS the target follows the posted millisecond and cannot erase a faster time
+PASS Cerro Cárcel has 32 different, clean, medal-pace daily ghosts
+PASS Cerro Cárcel locks a daily run through midnight and saves it at the correct date
+PASS Cerro Cárcel daily split offsets match every gate and only a clean full run is recorded
+PASS Cerro Alegre has 32 different, clean, medal-pace daily ghosts
+PASS Cerro Alegre locks a daily run through midnight and saves it at the correct date
+PASS Cerro Alegre daily split offsets match every gate and only a clean full run is recorded
+PASS dusk selection survives storage and daylight remains the default
+PASS Cerro Cárcel lies in the detailed sun map at both hours
+PASS Cerro Cárcel street and plaza lamps illuminate their own cell
+PASS Cerro Alegre lies in the detailed sun map at both hours
+PASS Cerro Alegre street and plaza lamps illuminate their own cell
+PASS back weight keeps speed over the same measured flight of steps
+PASS a pump released just before the roof carries over to the lip
+PASS rolling lip speeds on the guide clear the corresponding gaps
+PASS front braking, rear sliding and gutter drag each change the run
+PASS the first stair bypass has a higher peak speed than the treads
+PASS a low speed brush at a doorway remains rideable
+PASS the chase eye and tucked rider stay in the door aperture
+PASS dismount, recovery and recrossing a gate keep the first split
+PASS a replay seek recovers the same picture independent of direction
+PASS the replay contains four camera types and a slow landing sequence
+PASS the wall line changes road height and the house closes the air
+PASS Attack is opt-in, survives a guide toggle and persists locally
+PASS Attack calls each optional stair lip and keeps the Reed brake signal
+PASS interactive start, three red lamps and a green on tick 360
+PASS one warm-up earns one race, both timed and neither restartable
+PASS practice resets immediately and drills compare from the selected gate
+PASS practice commits a completed sector before retry without a full-run result
+PASS warm-up, final and automated practice cannot post unfinished sectors
+PASS switching hills keeps the active scene and loaded best tied to the right map
+PASS section ghosts always start at their matching split on both hills
+PASS each marked bend has a braking point and a release
+PASS linked turns give advance notice and keep the tighter speed target
+PASS toggling the autopilot on for a single tick invalidates a PB
+117 checks passed

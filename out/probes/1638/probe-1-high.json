@@ -1,0 +1,397 @@
+{
+  "ok": true,
+  "steps": [
+    {
+      "ms": 9
+    },
+    {
+      "ms": 59
+    },
+    {
+      "ms": 62
+    },
+    {
+      "ms": 503
+    },
+    {
+      "ms": 2
+    },
+    {
+      "ms": 45003
+    },
+    {
+      "ms": 31565
+    },
+    {
+      "ms": 1515
+    },
+    {
+      "ms": 9,
+      "result": {
+        "summary": {
+          "finished": true,
+          "frames": 4685,
+          "elapsedSec": 78.081,
+          "fps": 60,
+          "ms": {
+            "median": 16.6,
+            "p90": 17.6,
+            "p95": 17.9,
+            "p99": 18.5,
+            "max": 20
+          },
+          "cpu": {
+            "median": 0.9,
+            "p90": 1.3,
+            "p95": 1.4,
+            "p99": 1.6,
+            "max": 4.9
+          },
+          "calls": {
+            "median": 178,
+            "p90": 194,
+            "p95": 197,
+            "p99": 217,
+            "max": 232
+          },
+          "triangles": {
+            "median": 871930,
+            "p90": 980340,
+            "p95": 1046047,
+            "p99": 1088596,
+            "max": 1120600
+          },
+          "sections": [
+            {
+              "name": "Cerro Alegre",
+              "frames": 803,
+              "p95": 17.9,
+              "p99": 18.3,
+              "worst": 19.1,
+              "maxTriangles": 980436,
+              "maxCalls": 201
+            },
+            {
+              "name": "Escalera Templeman",
+              "frames": 502,
+              "p95": 17.7,
+              "p99": 18.2,
+              "worst": 18.9,
+              "maxTriangles": 925639,
+              "maxCalls": 196
+            },
+            {
+              "name": "Pasaje Templeman",
+              "frames": 477,
+              "p95": 17.8,
+              "p99": 18.5,
+              "worst": 18.7,
+              "maxTriangles": 920124,
+              "maxCalls": 190
+            },
+            {
+              "name": "Pasaje Gálvez",
+              "frames": 566,
+              "p95": 18,
+              "p99": 18.4,
+              "worst": 18.8,
+              "maxTriangles": 1120600,
+              "maxCalls": 232
+            },
+            {
+              "name": "Escalera Fischer",
+              "frames": 492,
+              "p95": 18.1,
+              "p99": 18.5,
+              "worst": 19,
+              "maxTriangles": 902187,
+              "maxCalls": 200
+            },
+            {
+              "name": "Urriola",
+              "frames": 544,
+              "p95": 18,
+              "p99": 18.5,
+              "worst": 18.9,
+              "maxTriangles": 915598,
+              "maxCalls": 200
+            },
+            {
+              "name": "Prat",
+              "frames": 650,
+              "p95": 18,
+              "p99": 18.4,
+              "worst": 18.7,
+              "maxTriangles": 984198,
+              "maxCalls": 184
+            },
+            {
+              "name": "Plaza Sotomayor",
+              "frames": 651,
+              "p95": 17.9,
+              "p99": 18.4,
+              "worst": 20,
+              "maxTriangles": 1103418,
+              "maxCalls": 179
+            }
+          ],
+          "over20": 0,
+          "slowest": [
+            {
+              "section": 7,
+              "ms": 20,
+              "cpu": 4.899999976158142,
+              "s": 870.2425177446911,
+              "calls": 167,
+              "triangles": 906850,
+              "programs": 35,
+              "air": false,
+              "pitch": -0.1
+            },
+            {
+              "section": 7,
+              "ms": 19.399999976158142,
+              "cpu": 2.200000047683716,
+              "s": 993.1372418121775,
+              "calls": 127,
+              "triangles": 822408,
+              "programs": 35,
+              "air": false,
+              "pitch": 0
+            },
+            {
+              "section": 0,
+              "ms": 19.100000023841858,
+              "cpu": 0.6999999284744263,
+              "s": 2.0102874793519465,
+              "calls": 162,
+              "triangles": 798662,
+              "programs": 35,
+              "air": false,
+              "pitch": 0
+            },
+            {
+              "section": 0,
+              "ms": 19.100000023841858,
+              "cpu": 1.100000023841858,
+              "s": 168.24004182290938,
+              "calls": 185,
+              "triangles": 849243,
+              "programs": 35,
+              "air": false,
+              "pitch": -0.2
+            },
+            {
+              "section": 7,
+              "ms": 19.100000023841858,
+              "cpu": 3.700000047683716,
+              "s": 853.2081834287256,
+              "calls": 161,
+              "triangles": 932468,
+              "programs": 35,
+              "air": false,
+              "pitch": -0.1
+            },
+            {
+              "section": 0,
+              "ms": 19,
+              "cpu": 1.100000023841858,
+              "s": 0.15710483066997633,
+              "calls": 162,
+              "triangles": 797854,
+              "programs": 35,
+              "air": false,
+              "pitch": 0
+            },
+            {
+              "section": 4,
+              "ms": 19,
+              "cpu": 1.5,
+              "s": 565.1940635873293,
+              "calls": 192,
+              "triangles": 882399,
+              "programs": 35,
+              "air": false,
+              "pitch": -0.3
+            },
+            {
+              "section": 1,
+              "ms": 18.899999976158142,
+              "cpu": 1.100000023841858,
+              "s": 285.06109466008826,
+              "calls": 183,
+              "triangles": 874037,
+              "programs": 35,
+              "air": false,
+              "pitch": 0
+            }
+          ]
+        },
+        "state": {
+          "line": 1,
+          "s": 993.1372418121775,
+          "x": 7.036483563539552e-9,
+          "y": 17.61,
+          "time": 78.0635903856501,
+          "start": 0,
+          "nextSplit": 8,
+          "splits": [
+            13.39983156425586,
+            21.744419771507108,
+            29.696591874719896,
+            39.13420161189871,
+            47.3397037624145,
+            56.40460356179071,
+            67.22819520194992,
+            78.0635903856501
+          ],
+          "speed": 14.183842691077375,
+          "yaw": 0.9091687087570465,
+          "pitch": 1.4629561999954716e-23,
+          "bodyPitch": 1.4629561999954716e-23,
+          "lean": -8.696803908579798e-8,
+          "steer": -4.713871938516134e-8,
+          "gaze": -8.799323814983729e-16,
+          "grounded": true,
+          "surface": "cobble",
+          "skid": 0,
+          "slide": 1.6954530578740334e-8,
+          "front": 1,
+          "rear": 0,
+          "pedal": 0,
+          "crank": 506.87978244534924,
+          "wheel": 2771.7298097629505,
+          "shift": -0.46,
+          "preload": 0,
+          "compression": 0.03869803754587618,
+          "crouch": 0.039053295638914916,
+          "frontWheel": 2771.7298097629505,
+          "rearWheel": 2780.003745335403,
+          "frontRoll": 14.183842691077375,
+          "rearRoll": 14.183842691077375,
+          "rebound": 0.18579133199783793,
+          "lastGrade": 0,
+          "stuck": 0,
+          "frontSlide": 4.384544204071531e-158,
+          "airTime": 0,
+          "crash": "",
+          "crashTime": 0,
+          "finished": true,
+          "vy": 0,
+          "flightSpeed": 12.836219359575942,
+          "heading": 0.9091687087570465,
+          "airHeight": 0,
+          "wobble": 5.839710977819292e-10,
+          "launch": 913.0258141801162,
+          "landing": "clean",
+          "buffer": 0,
+          "events": [
+            {
+              "type": "finish",
+              "time": 78.0635903856501
+            }
+          ],
+          "trick": "",
+          "trickPhase": 0,
+          "width": 11.436091586991864,
+          "side": 0,
+          "scrape": 0,
+          "light": 1.0928772707470432e-98,
+          "inside": 0,
+          "crowd": 1,
+          "dog": 0,
+          "contactTime": -78.06666666667486,
+          "touchdown": {
+            "time": 73.4666666666712,
+            "impact": 6.381299425848938,
+            "s": 927.0309813980729,
+            "x": 0.30109137207353454,
+            "y": 19.021951755779
+          },
+          "contact": null,
+          "crashes": 0,
+          "brushes": 0,
+          "nearFinish": 1,
+          "dogSide": 0,
+          "crowdSide": 0,
+          "stepDepth": 0.46,
+          "countdown": 0,
+          "onKerb": false,
+          "takeoffSpeed": 12.955290726606897,
+          "takeoffY": 22.443524222024642,
+          "peakAir": 5.588309721214433,
+          "lip": null,
+          "runout": 0
+        },
+        "audio": {
+          "status": "running",
+          "preparationMs": 173.09999990463257,
+          "time": 78.33066666666667,
+          "sampleRate": 48000,
+          "screen": "runout",
+          "peak": 0.3229377865791321,
+          "rms": 0.09551300639639917,
+          "volume": 0.7599999904632568,
+          "music": 0.37410977482795715,
+          "active": 18,
+          "cues": {
+            "start": 1,
+            "supporterHorn": 5,
+            "bark": 5,
+            "cowbell": 12,
+            "split": 7,
+            "jump": 3,
+            "land": 3,
+            "finish": 1
+          },
+          "levels": {
+            "crowd": 0.41500000000000004,
+            "applause": 0.655,
+            "wind": 0.04372122562934278,
+            "slipstream": 0,
+            "planks": 0,
+            "hub": 0,
+            "skid": 0,
+            "asphalt": 0,
+            "gravel": 0,
+            "cobble": 0,
+            "seams": 0,
+            "stairs": 0,
+            "brake": 0,
+            "roof": 0
+          },
+          "echoes": [
+            0.00003976025982410647,
+            0,
+            0.00010033542639575899,
+            0
+          ]
+        },
+        "memory": {
+          "line": 1,
+          "city": {
+            "trees": {
+              "near": 177,
+              "far": 4327
+            },
+            "total": 9494,
+            "mapped": 2017,
+            "spectators": 671
+          },
+          "geometries": 574,
+          "textures": 25,
+          "programs": 35,
+          "resolution": [
+            1920,
+            1080
+          ],
+          "moving": 2048
+        }
+      }
+    }
+  ],
+  "console": [],
+  "errors": [],
+  "shots": [],
+  "ms": 80885
+}

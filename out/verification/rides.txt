@@ -1,0 +1,88 @@
+﻿Cerro Cárcel steady finished 132.140s air 8.19s peak 74km/h brushes 0 crashes 0 margin 0.22
+Cerro Cárcel baseline finished 126.333s air 8.25s peak 76km/h brushes 0 crashes 0 margin 0.22
+Cerro Cárcel stairs finished 125.725s air 10.50s peak 80km/h brushes 0 crashes 0 margin 0.22
+Cerro Cárcel kerbs finished 124.933s air 8.25s peak 76km/h brushes 0 crashes 0 margin 0.22
+Cerro Cárcel wall finished 125.826s air 8.25s peak 76km/h brushes 0 crashes 0 margin 0.22
+Cerro Cárcel attack finished 123.816s air 10.50s peak 80km/h brushes 0 crashes 0 margin 0.22
+drop 140             5.5–25.5 m/s
+stair 195            15.5–24.5 m/s
+roof 373             9.5–26 m/s
+bus 827              11–26 m/s
+plaza 1092           6.5–19 m/s
+stair 1279           11–21 m/s
+container 1524       8.5–26 m/s
+freight 1539         5.5–26 m/s
+whale 1625           6.5–23.5 m/s
+flowers 1670         6.5–26 m/s
+{
+  noise: 0.1,
+  n: 40,
+  finishes: 40,
+  mean: 126.33687572032154,
+  crashes: 0,
+  brushes: 0,
+  sections: []
+}
+{
+  noise: 0.25,
+  n: 40,
+  finishes: 40,
+  mean: 126.36331664492866,
+  crashes: 0,
+  brushes: 0,
+  sections: []
+}
+{
+  noise: 0.45,
+  n: 40,
+  finishes: 40,
+  mean: 126.50192345912573,
+  crashes: 0,
+  brushes: 4,
+  sections: [
+    { name: 'Cerro Cárcel', crashes: 0, brushes: 1 },
+    { name: 'Manzano', crashes: 0, brushes: 1 },
+    { name: 'Aquiles Reed', crashes: 0, brushes: 2 }
+  ]
+}
+Cerro Alegre steady finished 81.737s air 3.29s peak 62km/h brushes 0 crashes 0 margin 0.28
+Cerro Alegre baseline finished 78.064s air 3.32s peak 62km/h brushes 0 crashes 0 margin 0.28
+Cerro Alegre stairs finished 77.797s air 5.57s peak 69km/h brushes 0 crashes 0 margin 0.28
+Cerro Alegre kerbs finished 77.297s air 3.32s peak 62km/h brushes 0 crashes 0 margin 0.08
+Cerro Alegre wall finished 78.005s air 3.32s peak 62km/h brushes 0 crashes 0 margin 0.28
+Cerro Alegre attack finished 76.956s air 5.56s peak 69km/h brushes 0 crashes 0 margin 0.08
+stair 196            15.5–24.5 m/s
+drop 379             6.5–26 m/s
+stair 543            11.5–17 m/s
+roof 729             9–19.5 m/s
+plaza 913            7.5–26 m/s
+{
+  noise: 0.1,
+  n: 40,
+  finishes: 40,
+  mean: 78.06856839605288,
+  crashes: 0,
+  brushes: 0,
+  sections: []
+}
+{
+  noise: 0.25,
+  n: 40,
+  finishes: 40,
+  mean: 78.08029962046383,
+  crashes: 0,
+  brushes: 0,
+  sections: []
+}
+{
+  noise: 0.45,
+  n: 40,
+  finishes: 40,
+  mean: 78.14940077660103,
+  crashes: 0,
+  brushes: 3,
+  sections: [
+    { name: 'Pasaje Gálvez', crashes: 0, brushes: 2 },
+    { name: 'Prat', crashes: 0, brushes: 1 }
+  ]
+}

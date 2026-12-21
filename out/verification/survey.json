@@ -1,0 +1,447 @@
+{
+  "source": "Street and building data © OpenStreetMap contributors (ODbL). Terrain from Mapzen/AWS Terrain Tiles (SRTM and other public sources).",
+  "units": "Metres. Each position is [east, elevation, south]. Deviations are perpendicular or to the closest endpoint in plan.",
+  "ways": 1111,
+  "steps": 176,
+  "buildings": 2020,
+  "elevations": 28985,
+  "courses": [
+    {
+      "name": "Cerro Cárcel",
+      "start": [
+        -620.1,
+        227.6,
+        637.9
+      ],
+      "end": [
+        390.6,
+        29,
+        -175.5
+      ],
+      "drop": 198.6,
+      "graphLength": 1805.411,
+      "length": 1716.379,
+      "nodes": 111,
+      "wayCount": 22,
+      "legs": [
+        {
+          "id": 1024010808,
+          "name": "Bocaccio",
+          "from": 1805284216,
+          "to": 9442876902
+        },
+        {
+          "id": 1024010809,
+          "name": "Bocaccio",
+          "from": 9442876902,
+          "to": 275816439
+        },
+        {
+          "id": 201042808,
+          "name": "Carlos Pezoa Véliz",
+          "from": 275816439,
+          "to": 275816437
+        },
+        {
+          "id": 201041811,
+          "name": "Bocaccio",
+          "from": 275816437,
+          "to": 1805284416
+        },
+        {
+          "id": 926428030,
+          "name": "Bocaccio",
+          "from": 1805284416,
+          "to": 6131102113
+        },
+        {
+          "id": 169358823,
+          "name": "Manzano",
+          "from": 6131102113,
+          "to": 1805284000
+        },
+        {
+          "id": 967288615,
+          "name": "José Joaquín Pérez",
+          "from": 1805284000,
+          "to": 1805284278
+        },
+        {
+          "id": 169358829,
+          "name": "Caupolicán",
+          "from": 1805284278,
+          "to": 292406370
+        },
+        {
+          "id": 26659375,
+          "name": "Carlos Lyon",
+          "from": 292406370,
+          "to": 297422640
+        },
+        {
+          "id": 26659311,
+          "name": "Avenida Alemania",
+          "from": 297422640,
+          "to": 262526135
+        },
+        {
+          "id": 351029718,
+          "name": "Ricardo Cumming",
+          "from": 262526135,
+          "to": 292405262
+        },
+        {
+          "id": 386734922,
+          "name": "Ricardo Cumming",
+          "from": 292405262,
+          "to": 3443949773
+        },
+        {
+          "id": 927882577,
+          "name": "Ricardo Cumming",
+          "from": 3443949773,
+          "to": 276565006
+        },
+        {
+          "id": 26659307,
+          "name": "Ricardo Cumming",
+          "from": 276565006,
+          "to": 5310766589
+        },
+        {
+          "id": 549790901,
+          "name": "Aquiles Reed",
+          "from": 5310766589,
+          "to": 278378429
+        },
+        {
+          "id": 163405253,
+          "name": "",
+          "from": 278378429,
+          "to": 1751051040
+        },
+        {
+          "id": 615559451,
+          "name": "Aquiles Reed",
+          "from": 1751051040,
+          "to": 1751051032
+        },
+        {
+          "id": 25543586,
+          "name": "Atahualpa",
+          "from": 1751051032,
+          "to": 3567442302
+        },
+        {
+          "id": 351029723,
+          "name": "Plaza El Descanso",
+          "from": 3567442302,
+          "to": 276565015
+        },
+        {
+          "id": 26659307,
+          "name": "Ricardo Cumming",
+          "from": 276565015,
+          "to": 5311521056
+        },
+        {
+          "id": 23616244,
+          "name": "Almirante Montt",
+          "from": 5311521056,
+          "to": 5311521052
+        },
+        {
+          "id": 313485860,
+          "name": "Plaza Aníbal Pinto",
+          "from": 5311521052,
+          "to": 3789187622
+        }
+      ],
+      "alignment": {
+        "samples": 6866,
+        "median": 0.14,
+        "p95": 3.234,
+        "max": 12.739,
+        "peakStation": 1469
+      },
+      "flights": 8,
+      "treads": 299,
+      "gates": [
+        {
+          "name": "Cerro Cárcel",
+          "s": 0,
+          "position": [
+            -620.1,
+            227.6,
+            637.9
+          ]
+        },
+        {
+          "name": "Escalera Bocaccio",
+          "s": 185,
+          "position": [
+            -498.553,
+            181.286,
+            500.646
+          ]
+        },
+        {
+          "name": "Manzano",
+          "s": 310,
+          "position": [
+            -416.434,
+            150.158,
+            445.298
+          ]
+        },
+        {
+          "name": "José Joaquín Pérez",
+          "s": 426,
+          "position": [
+            -321.948,
+            139.376,
+            414.474
+          ]
+        },
+        {
+          "name": "Carlos Lyon",
+          "s": 546,
+          "position": [
+            -234.12,
+            123.801,
+            371.748
+          ]
+        },
+        {
+          "name": "Ricardo Cumming",
+          "s": 699,
+          "position": [
+            -122.041,
+            107.762,
+            320.294
+          ]
+        },
+        {
+          "name": "Plaza Bismarck",
+          "s": 1037,
+          "position": [
+            181.561,
+            69.347,
+            210.365
+          ]
+        },
+        {
+          "name": "Aquiles Reed",
+          "s": 1197,
+          "position": [
+            192.305,
+            64.878,
+            74.524
+          ]
+        },
+        {
+          "name": "Atahualpa",
+          "s": 1305,
+          "position": [
+            106.541,
+            54.272,
+            33.066
+          ]
+        },
+        {
+          "name": "Plaza El Descanso",
+          "s": 1464,
+          "position": [
+            210.068,
+            46.492,
+            -32.446
+          ]
+        },
+        {
+          "name": "Plaza Aníbal Pinto",
+          "s": 1587,
+          "position": [
+            293.183,
+            33.31,
+            -116.27
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cerro Alegre",
+      "start": [
+        -160.6,
+        106.9,
+        -89.9
+      ],
+      "end": [
+        81,
+        17.61,
+        -727.1
+      ],
+      "drop": 89.29,
+      "graphLength": 1020.398,
+      "length": 993.137,
+      "nodes": 57,
+      "wayCount": 12,
+      "legs": [
+        {
+          "id": 23617670,
+          "name": "Templeman",
+          "from": 255787071,
+          "to": 255790084
+        },
+        {
+          "id": 23617667,
+          "name": "Templeman",
+          "from": 255790084,
+          "to": 255385312
+        },
+        {
+          "id": 386734912,
+          "name": "Templeman",
+          "from": 255385312,
+          "to": 256616827
+        },
+        {
+          "id": 25480624,
+          "name": "Pasaje Templeman",
+          "from": 256616827,
+          "to": 1489764713
+        },
+        {
+          "id": 23699613,
+          "name": "",
+          "from": 1489764713,
+          "to": 277652185
+        },
+        {
+          "id": 23699743,
+          "name": "Pasaje Gálvez",
+          "from": 277652185,
+          "to": 278612886
+        },
+        {
+          "id": 25562344,
+          "name": "Escalera Fischer",
+          "from": 278612886,
+          "to": 9092237549
+        },
+        {
+          "id": 983355343,
+          "name": "",
+          "from": 9092237549,
+          "to": 9092237550
+        },
+        {
+          "id": 23704826,
+          "name": "Urriola",
+          "from": 9092237550,
+          "to": 255385336
+        },
+        {
+          "id": 23699437,
+          "name": "Prat",
+          "from": 255385336,
+          "to": 277654405
+        },
+        {
+          "id": 1174675747,
+          "name": "Prat",
+          "from": 277654405,
+          "to": 9084669655
+        },
+        {
+          "id": 551999607,
+          "name": "Plaza Sotomayor",
+          "from": 9084669655,
+          "to": 5330154688
+        }
+      ],
+      "alignment": {
+        "samples": 3973,
+        "median": 0.254,
+        "p95": 1.346,
+        "max": 3.156,
+        "peakStation": 567
+      },
+      "flights": 6,
+      "treads": 186,
+      "gates": [
+        {
+          "name": "Cerro Alegre",
+          "s": 0,
+          "position": [
+            -160.6,
+            106.9,
+            -89.9
+          ]
+        },
+        {
+          "name": "Escalera Templeman",
+          "s": 181,
+          "position": [
+            -15.756,
+            84.122,
+            -198.046
+          ]
+        },
+        {
+          "name": "Pasaje Templeman",
+          "s": 307,
+          "position": [
+            85.021,
+            64.695,
+            -273.608
+          ]
+        },
+        {
+          "name": "Pasaje Gálvez",
+          "s": 405,
+          "position": [
+            58.97,
+            58.457,
+            -351.994
+          ]
+        },
+        {
+          "name": "Escalera Fischer",
+          "s": 493,
+          "position": [
+            95.604,
+            56.68,
+            -386.318
+          ]
+        },
+        {
+          "name": "Urriola",
+          "s": 575,
+          "position": [
+            87.744,
+            42.864,
+            -445.102
+          ]
+        },
+        {
+          "name": "Prat",
+          "s": 694,
+          "position": [
+            123.112,
+            35.082,
+            -540.256
+          ]
+        },
+        {
+          "name": "Plaza Sotomayor",
+          "s": 852,
+          "position": [
+            -3.411,
+            25.989,
+            -634.225
+          ]
+        }
+      ]
+    }
+  ]
+}

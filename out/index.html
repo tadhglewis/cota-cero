@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cota Cero · Film room</title>
+<style>
+:root{color-scheme:dark;--ink:#0b1c35;--paper:#fff9ea;--gold:#ffda34;--red:#ff4c30;--mint:#34ebc5;--muted:#b6c8db;
+ --edge:clamp(16px,3.15vw,100px);--race:"Bahnschrift","Segoe UI",sans-serif;
+ font:600 clamp(13px,1.03vw,22px)/1.2 "Segoe UI",sans-serif;color:var(--paper);background:var(--ink)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;height:100vh;height:100dvh;display:grid;grid-template: auto minmax(0,1fr) auto / minmax(0,1fr);font-variant-numeric:tabular-nums}
+a,button,input{color:inherit;font:inherit;cursor:pointer;touch-action:manipulation}
+a,button,.brand,header,footer,.transport,.tools,nav,.details{display:flex;align-items:center;gap:.65em;white-space:nowrap}
+a,button{background:none;border:0;padding:0;text-decoration:none;justify-content:center}
+a:hover,button:enabled:hover{color:var(--gold)}
+button:disabled{cursor:default}
+:focus-visible{outline:2px solid var(--mint);outline-offset:-2px}
+.glyph{width:1.32em;height:1.32em}
+header,footer{padding-left:max(var(--edge),env(safe-area-inset-left));padding-right:max(var(--edge),env(safe-area-inset-right));justify-content:space-between}
+header{padding-top:max(.88em,env(safe-area-inset-top));padding-bottom:.9em;gap:1.5em;border-bottom:1px solid #fff2}
+.brand{gap:.39em;font:italic 900 1.57em/1 Impact,"Arial Black",sans-serif;text-transform:uppercase;letter-spacing:.018em}
+.crest{width:1.61em;color:var(--gold)}
+nav{gap:clamp(1.1em,2.4vw,3em);overflow:auto;scrollbar-width:none}
+nav a{height:2.5em;font:800 1.1em var(--race);color:var(--muted);position:relative}
+nav [aria-current]{color:var(--paper)}
+nav [aria-current]:after{content:"";position:absolute;bottom:.08em;inset-inline:0;height:.2em;background:var(--gold);transform:skew(-13deg)}
+.jump{font:italic 900 1.05em var(--race);text-transform:uppercase;padding:.48em 1.22em;position:relative;isolation:isolate;color:var(--ink)}
+.jump:before{content:"";position:absolute;inset:0;z-index:-1;background:var(--gold);border-radius:2px;transform:skewX(-13deg);box-shadow:-.22em .19em var(--red)}
+.jump:hover:before{background:var(--paper)}
+.jump:hover{color:var(--ink)}
+main{container-type:size;min-height:0;display:grid;place-items:center;overflow:hidden;background:#041122}
+#picture{position:relative;width:100%;height:100%;overflow:hidden;cursor:pointer}
+#picture:is(.crop,.sheet,.contact),#mosaic{width:min(100cqw,177.77778cqh);height:min(100cqh,56.25cqw)}
+#photo,#overview{display:block;width:100%;height:100%;object-fit:contain;user-select:none}
+.crop #photo{width:400%;height:400%}
+#preview,#cell{display:none}
+.sheet #cell,#cursor{display:block;position:absolute;left:0;top:0;width:25%;height:25%;border:3px solid var(--gold);box-shadow:inset 0 0 0 1px var(--ink);pointer-events:none}
+#picture:is(.sheet,.contact),#preview{cursor:zoom-in}
+#stage.split{display:flex;flex-direction:column;justify-content:center;gap:3vh}
+#stage.split :is(#picture,#preview){display:block;position:relative;width:min(100cqw,calc(88.88889cqh - 2.6667vh));height:min(56.25cqw,calc(50cqh - 1.5vh))}
+#stage.split :is(#preview,#mosaic){width:min(93cqw,calc(88.88889cqh - 2.6667vh));height:min(52.3125cqw,calc(50cqh - 1.5vh))}
+#mosaic{display:grid;grid-template:repeat(3,1fr) / repeat(3,1fr);gap:.2em}
+#mosaic button{height:100%;min-height:0;position:relative;overflow:hidden;cursor:zoom-in;border-radius:0}
+#mosaic img{position:absolute;width:100%;height:100%;object-fit:contain}
+#mosaic span{position:absolute;bottom:.31em;left:.38em;font:700 clamp(10px,1.32cqw,24px) var(--race);padding:.17em .42em;background:#081729cf}
+#mosaic button:is(.selected,:hover,:focus-visible):after{content:"";position:absolute;inset:0;border:3px solid var(--gold)}
+#mosaic .selected span{color:var(--ink);background:var(--gold)}
+footer{padding-top:1em;padding-bottom:max(1em,env(safe-area-inset-bottom));gap:1.25em;border-top:1px solid #fff2}
+button,.tools a{border-radius:.28em;min-width:2.8em;height:2.8em}
+.transport{gap:.2em}
+.transport .glyph{width:1.56em;height:1.56em}
+#play{background:var(--gold);color:var(--ink);border-radius:50%;width:3.16em;height:3.16em}
+#play:hover{color:var(--ink);background:var(--paper)}
+#play[aria-label=Play] .glyph:last-child,#play[aria-label=Pause] .glyph:first-child{display:none}
+.details{display:grid;gap:.32em;min-width:11em;max-width:18em}
+#caption{text-overflow:ellipsis;overflow:hidden;font:750 1.18em var(--race)}
+#info{font-size:.88em;color:var(--muted);letter-spacing:.06em}
+#clock,#total{font:700 1.14em var(--race)}
+#clock{color:var(--gold)}
+#total{color:var(--muted)}
+#seek{flex:1;width:100%;min-width:3em;appearance:none;background:none;height:2.5em;margin:0;accent-color:var(--gold)}
+#seek::-webkit-slider-runnable-track{border-radius:.25em;height:.36em;background:linear-gradient(90deg,var(--gold) var(--progress),#66809e var(--progress))}
+#seek::-webkit-slider-thumb{appearance:none;border-radius:50%;background:var(--gold);width:1.05em;height:1.05em;margin-top:-.345em}
+#seek::-moz-range-track{height:.36em;background:#66809e;border-radius:.25em}
+#seek::-moz-range-progress{height:.36em;background:var(--gold)}
+#seek::-moz-range-thumb{border:none;border-radius:50%;background:var(--gold);width:1.05em;height:1.05em}
+.tools{gap:.42em}
+.tools>*{border:1px solid #d2e9ff40;padding:0 .73em}
+#grid[aria-pressed=true]{color:var(--ink);background:var(--gold)}
+#rate{width:3.5em;font-weight:700}
+#camera:enabled:after{content:"";width:.45em;height:.45em;border:2px solid currentColor;border-left:none;border-bottom:none;transform:rotate(45deg);margin-right:.2em}
+@media(max-width:940px){
+ footer{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;gap:.7em 1em}
+ .details{grid-area:1/1/2/3;min-width:0;max-width:none}
+ .tools{grid-area:1/3/2/5;justify-self:end}
+ .transport{grid-area:2/1}
+ #clock{grid-area:2/2}
+ #seek{grid-area:2/3}
+ #total{grid-area:2/4}
+}
+@media(max-width:740px){
+ header{flex-wrap:wrap;gap:.6em;padding-bottom:.4em}
+ nav{width:100%;order:3;gap:1.55em}
+ .tools>*{padding:0 .5em}
+ .tools{gap:.25em}
+ #file span{display:none}
+}
+@media(max-width:540px){
+ :root{--edge:13px}
+ header{padding-top:1em;gap:1em}
+ .brand{font-size:1.4em}
+ .jump{font-size:.97em}
+ footer{gap:.42em .8em;grid-template-columns:auto minmax(0,1fr) auto}
+ .details{grid-column:1/4;display:flex;justify-content:space-between;gap:.5em}
+ #info{letter-spacing:0}
+ .tools{grid-area:3/2/4/4}
+ .transport{grid-area:3/1}
+ #clock{grid-area:2/1}
+ #seek{grid-area:2/1/3/4;justify-self:center;width:calc(100% - 8em)}
+ #total{grid-area:2/3}
+ .transport{gap:0}
+ #camera .glyph{display:none}
+ #camera{gap:.48em}
+ .tools>*,.transport>*{min-width:2.52em}
+ #rate{width:3em}
+}
+@media(max-width:375px){
+ footer{font-size:12px}
+ nav{gap:1em;font-size:12px}
+ .tools>*{padding:0 .36em}
+}
+@media(max-height:520px) and (min-width:541px){
+ :root{--edge:14px}
+ header{flex-wrap:nowrap;gap:1.3em;padding-block:.36em .48em}
+ nav{order:0;gap:1.15em;width:auto}
+ nav a{font-size:1em}
+ .brand{font-size:1.23em}
+ .jump{font-size:.9em}
+ footer{display:flex;gap:.55em;font-size:.91em;padding-block:.51em}
+ .details,#file span{display:none}
+ .tools>*{padding-inline:.6em}
+}
+</style>
+</head>
+<body>
+<header><span class="brand"><svg viewBox="0 0 110 100" class="crest" aria-hidden="true">
+  <g transform="translate(55 50) skewX(-8)" stroke="currentColor" stroke-width="13" fill="none">
+    <path d="M34 26a43 43 0 1 1 0-52"/>
+    <path d="M18 14a23 23 0 1 1 0-28"/>
+    <path d="M5 -6h17v8h14v8h13" stroke-width="10"/>
+  </g></svg><b>Cota Cero</b></span><nav id="tabs" aria-label="Collection"></nav>
+<a class="jump" href="../dist/index.html">Play game <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 5l7 7-7 7M12 5l7 7-7 7"/></svg></a></header>
+<main id="stage">
+<div id="picture"><img id="photo" draggable="false" alt=""><span id="cell"></span></div>
+<div id="preview"><img id="overview" draggable="false" alt=""><span id="cursor"></span></div>
+<div id="mosaic" hidden></div>
+</main>
+<footer>
+<div class="transport">
+<button id="prev" title="Previous · Left arrow" aria-label="Previous"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 5v14M19 5 9 12l10 7Z"/></svg></button>
+<button id="play" title="Play or pause · Space" aria-label="Play"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M6 4l14 8-14 8V4Z"/></svg><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M8 5v14m8-14v14"/></svg></button>
+<button id="next" title="Next · Right arrow" aria-label="Next"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M19 5v14M5 5l10 7-10 7Z"/></svg></button>
+</div>
+<div class="details"><span id="caption"></span><span id="info"></span></div>
+<span id="clock"></span><input id="seek" type="range" min="0" aria-label="Position"><span id="total"></span>
+<div class="tools">
+<button id="camera" title="Cycle camera · C"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 7h3l2-3h6l2 3h3v12H4ZM12 10a3 3 0 1 1 0 6 3 3 0 1 1 0-6Z"/></svg><span id="angle"></span></button>
+<button id="rate" title="Playback speed · V">1×</button>
+<button id="grid" title="Full sheet · G" aria-label="Full sheet"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button>
+<a id="file" target="_blank" rel="noopener" title="Open PNG" aria-label="Open PNG"><span>Open PNG</span><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4H4v16h16v-8M14 3h7v7M21 3 10 14"/></svg></a>
+</div>
+</footer>
+<script>(function viewer(groups){
+  const get=id=>document.getElementById(id)
+  const picture=get('picture'),photo=get('photo'),play=get('play'),range=get('seek')
+  const preview=get('preview'),mosaic=get('mosaic'),compact=matchMedia('(max-aspect-ratio: 10/17)')
+  const preload=new Image(),tabs=new Map()
+  let group,view,frame=0,whole=false,playing=false,raf,rate=1
+  const max=()=>view?view.frames-1:group.items.length-1
+  const index=()=>view?Math.floor(frame/16):frame
+  const cells=()=>view?16:9
+  const stamp=i=>8*view.items[Math.floor(i/16)].index+i%16/2
+  const clock=t=>Math.floor(t/60)+':'+(t%60).toFixed(1).padStart(4,'0')
+  const within=n=>Math.min(max(),Math.max(0,n))
+  const seekTime=t=>{
+    // Preserve capture time across cameras, even with gaps in the pages.
+    let best=0
+    for(let i=1;i<=max();i++)if(Math.abs(stamp(i)-t)<Math.abs(stamp(best)-t))best=i
+    return best
+  }
+  function remember(){
+    const key=view?group.key+'-'+view.camera.toLowerCase()+'/'+stamp(frame):group.key+'/'+(frame+1)
+    try{history.replaceState(null,'','#'+key)}catch{}
+  }
+  // Keep one page of development shots in the DOM, even on long timelines.
+  function thumbnails(page){
+    const first=page*cells()
+    const id=group.key+page
+    if(mosaic.dataset.id!==id){
+      mosaic.dataset.id=id
+      mosaic.replaceChildren()
+      group.items.slice(first,first+cells()).forEach((item,i)=>{
+        const tile=document.createElement('button')
+        const image=new Image(),label=document.createElement('span')
+        image.src=item.file
+        image.alt=item.caption
+        label.textContent=item.time||String(first+i+1)
+        tile.title=item.caption
+        tile.append(image,label)
+        tile.onclick=()=>{whole=false;move(first+i)}
+        mosaic.append(tile)
+      })
+    }
+    for(let i=0;i<mosaic.children.length;i++)mosaic.children[i].classList.toggle('selected',i===frame-first)
+  }
+  function show(){
+    const page=index(),items=view?view.items:group.items,item=items[page]
+    const sheet=Math.floor(frame/cells()),lastSheet=Math.floor(max()/cells())
+    if(photo.getAttribute('src')!==item.file){
+      photo.src=get('file').href=item.file
+      if(items[page+1])preload.src=items[page+1].file
+    }
+    const contact=item.sheet===frame,tile=view?frame%16:item.sheet!=null?frame-item.sheet-1:-1
+    const album=!view&&(whole||item.sheet==null&&items.length>1)
+    const translate='translate('+(tile%4)*100+'%,'+Math.floor(tile/4)*100+'%)'
+    picture.className=view?whole?'sheet':'crop':contact?'contact':''
+    picture.hidden=album&&whole
+    const x=frame%4,y=Math.floor(frame%16/4)
+    photo.style.transform=view&&!whole?'translate('+(-25*x)+'%,'+(-25*y)+'%)':''
+    if(whole)get('cell').style.transform=translate
+    const previewing=compact.matches&&!whole&&tile>=0
+    const browsing=album&&(whole||compact.matches&&photo.naturalHeight<=photo.naturalWidth)
+    get('stage').classList.toggle('split',previewing||browsing&&!whole)
+    preview.hidden=!previewing
+    mosaic.hidden=!browsing
+    if(browsing)thumbnails(sheet)
+    if(previewing){
+      const file=view?item.file:items[item.sheet].file
+      if(get('overview').getAttribute('src')!==file)get('overview').src=file
+      get('cursor').style.transform=translate
+    }
+    get('grid').disabled=get('grid').hidden=!view&&!album&&item.sheet==null
+    get('camera').hidden=!view
+    get('grid').setAttribute('aria-pressed',String(whole||contact))
+    get('grid').title=(whole||contact?'Single frame':'Full sheet')+' · G'
+    get('caption').textContent=view?group.name:item.caption
+    get('clock').textContent=view?clock(stamp(frame)):item.time||String(frame+1).padStart(2,'0')
+    get('total').textContent=view?clock(stamp(max())):items.at(-1).time||String(items.length)
+    get('info').textContent=whole?'Sheet '+(sheet+1)+' / '+(lastSheet+1):
+      view?'Frame '+(frame+1)+' / '+(max()+1):contact?'Choose a view':item.time?(frame+1)+' / '+items.length:item.location
+    if(view){
+      get('angle').textContent=view.camera
+      get('camera').disabled=group.views.length===1
+    }
+    photo.alt=(view?group.name+' · '+view.camera+' · '+clock(stamp(frame)):item.caption)
+    range.max=whole?lastSheet:max()
+    range.value=whole?sheet:frame
+    range.setAttribute('aria-valuetext',photo.alt)
+    range.style.setProperty('--progress',100*range.value/Math.max(1,range.max)+'%')
+    play.disabled=max()===0
+    range.disabled=get('next').disabled=get('prev').disabled=+range.max===0
+  }
+  function pause(){
+    cancelAnimationFrame(raf)
+    playing=false
+    play.setAttribute('aria-label','Play')
+    if(group)remember()
+  }
+  function start(){
+    const origin=performance.now()
+    const interval=(view?500:group.key==='timeline'?1500:2600)/rate
+    if(frame>=max()){frame=0;show()}
+    const first=frame
+    play.setAttribute('aria-label','Pause')
+    playing=true
+    // Absolute elapsed time prevents repeated decode delays drifting the clock.
+    function tick(now){
+      const target=first+Math.floor(Math.max(0,now-origin)/interval)
+      if(target>max())return pause()
+      if(target!==frame){frame=target;show()}
+      raf=requestAnimationFrame(tick)
+    }
+    raf=requestAnimationFrame(tick)
+  }
+  function move(n){
+    pause()
+    frame=within(n)
+    show()
+    remember()
+  }
+  function step(d){
+    const i=whole?(Math.floor(frame/cells())+d)*cells():frame+d
+    move(i<0?max():i>max()?0:i)
+  }
+  function select(hash){
+    const [slug,value]=hash.split('/'),[key,angle]=slug.split('-')
+    pause()
+    group=groups.find(g=>g.key===key)||groups[0]
+    view=group.views?.find(v=>v.camera.toLowerCase()===angle)||group.views?.[0]
+    whole=false
+    frame=view?seekTime(+value||0):within(Math.round(+value||1)-1)
+    for(const [g,tab] of tabs){
+      if(g===group){
+        tab.setAttribute('aria-current','page')
+        tab.scrollIntoView({block:'nearest',inline:'nearest'})
+      }else tab.removeAttribute('aria-current')
+    }
+    show()
+    remember()
+  }
+  for(const g of groups){
+    const tab=document.createElement('a')
+    tab.textContent=g.name
+    tab.href='#'+g.key
+    get('tabs').append(tab)
+    tabs.set(g,tab)
+  }
+  get('camera').onclick=()=>{
+    if(!view)return
+    const resume=playing,t=stamp(frame)
+    pause()
+    view=group.views[(group.views.indexOf(view)+1)%group.views.length]
+    frame=seekTime(t)
+    show()
+    remember()
+    if(resume&&frame<max())start()
+  }
+  get('rate').onclick=()=>{
+    const resume=playing
+    pause()
+    rate=rate===4?.5:rate*2
+    get('rate').textContent=rate+'×'
+    if(resume)start()
+  }
+  get('grid').onclick=()=>{
+    if(!view&&!whole&&group.items[frame].sheet!=null){
+      const sheet=group.items[frame].sheet
+      move(frame===sheet?frame+1:sheet)
+      return
+    }
+    pause()
+    whole=!whole
+    show()
+  }
+  play.onclick=()=>{
+    if(playing)return pause()
+    if(whole){whole=false;show()}
+    start()
+  }
+  get('prev').onclick=()=>step(-1)
+  get('next').onclick=()=>step(1)
+  range.oninput=()=>move(+range.value*(whole?cells():1))
+  picture.onclick=preview.onclick=e=>{
+    if(e.currentTarget===picture&&!whole&&group.items?.[frame].sheet!==frame)return play.click()
+    const rect=e.currentTarget.getBoundingClientRect()
+    const col=Math.floor(4*(e.clientX-rect.x)/rect.width)
+    const row=Math.floor(4*(e.clientY-rect.y)/rect.height)
+    whole=false
+    const start=view?index()*16:group.items[frame].sheet+1
+    move(start+row*4+col)
+  }
+  addEventListener('keydown',e=>{
+    if(e.altKey||e.metaKey||e.ctrlKey)return
+    switch(e.code){
+      case 'Space':play.click();break
+      case 'ArrowLeft':step(-1);break
+      case 'ArrowRight':step(1);break
+      case 'Home':move(0);break
+      case 'End':move(max());break
+      case 'KeyC':get('camera').click();break
+      case 'KeyG':get('grid').click();break
+      case 'KeyV':get('rate').click();break
+      default:return
+    }
+    e.preventDefault()
+  })
+  photo.onload=()=>{if(compact.matches&&!view)show()}
+  compact.addEventListener('change',show)
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()})
+  addEventListener('hashchange',()=>select(location.hash.slice(1)))
+  select(location.hash.slice(1))
+})([{"key":"highlights","name":"Highlights","items":[{"file":"shots/contact.jpg","caption":"Contact sheet","location":"Cerro Cárcel","sheet":0},{"file":"shots/cerro-c%C3%A1rcel.jpg","caption":"Cerro Cárcel","location":"Cerro Cárcel","sheet":0},{"file":"shots/chute.jpg","caption":"Chute","location":"Cerro Cárcel","sheet":0},{"file":"shots/the-gap.jpg","caption":"The Gap","location":"Cerro Cárcel","sheet":0},{"file":"shots/through-the-house.jpg","caption":"Through the House","location":"Cerro Cárcel","sheet":0},{"file":"shots/drop.jpg","caption":"Drop","location":"Cerro Cárcel","sheet":0},{"file":"shots/bocaccio.jpg","caption":"Bocaccio","location":"Cerro Cárcel","sheet":0},{"file":"shots/manzano.jpg","caption":"Manzano","location":"Cerro Cárcel","sheet":0},{"file":"shots/p%C3%A9rez.jpg","caption":"Pérez","location":"Cerro Cárcel","sheet":0},{"file":"shots/bus.jpg","caption":"Bus","location":"Cerro Cárcel","sheet":0},{"file":"shots/cumming.jpg","caption":"Cumming","location":"Cerro Cárcel","sheet":0},{"file":"shots/bismarck.jpg","caption":"Bismarck","location":"Cerro Cárcel","sheet":0},{"file":"shots/aquiles-reed.jpg","caption":"Aquiles Reed","location":"Cerro Cárcel","sheet":0},{"file":"shots/atahualpa.jpg","caption":"Atahualpa","location":"Cerro Cárcel","sheet":0},{"file":"shots/container.jpg","caption":"Container","location":"Cerro Cárcel","sheet":0},{"file":"shots/whale-tail.jpg","caption":"Whale Tail","location":"Cerro Cárcel","sheet":0},{"file":"shots/an%C3%ADbal-pinto.jpg","caption":"Aníbal Pinto","location":"Cerro Cárcel","sheet":0},{"file":"shots/alegre/contact.jpg","caption":"Contact sheet","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/cerro-alegre.jpg","caption":"Cerro Alegre","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/galos.jpg","caption":"Galos","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/templeman.jpg","caption":"Templeman","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/stair-gap.jpg","caption":"Stair Gap","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/pasaje-templeman.jpg","caption":"Pasaje Templeman","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/gallery.jpg","caption":"Gallery","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/drop.jpg","caption":"Drop","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/pasaje-g%C3%A1lvez.jpg","caption":"Pasaje Gálvez","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/hairpin.jpg","caption":"Hairpin","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/fischer.jpg","caption":"Fischer","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/urriola.jpg","caption":"Urriola","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/prat.jpg","caption":"Prat","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/roof-gap.jpg","caption":"Roof Gap","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/ramos.jpg","caption":"Ramos","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/leap.jpg","caption":"Leap","location":"Cerro Alegre","sheet":17},{"file":"shots/alegre/plaza-sotomayor.jpg","caption":"Plaza Sotomayor","location":"Cerro Alegre","sheet":17}]},{"key":"line0","name":"Cerro Cárcel","views":[{"camera":"Helmet","items":[{"index":0,"file":"film/line0-00.jpg"},{"index":1,"file":"film/line0-01.jpg"},{"index":2,"file":"film/line0-02.jpg"},{"index":3,"file":"film/line0-03.jpg"},{"index":4,"file":"film/line0-04.jpg"},{"index":5,"file":"film/line0-05.jpg"},{"index":6,"file":"film/line0-06.jpg"},{"index":7,"file":"film/line0-07.jpg"},{"index":8,"file":"film/line0-08.jpg"},{"index":9,"file":"film/line0-09.jpg"},{"index":10,"file":"film/line0-10.jpg"},{"index":11,"file":"film/line0-11.jpg"},{"index":12,"file":"film/line0-12.jpg"},{"index":13,"file":"film/line0-13.jpg"},{"index":14,"file":"film/line0-14.jpg"},{"index":15,"file":"film/line0-15.jpg"}],"frames":253},{"camera":"Chase","items":[{"index":0,"file":"film/chase/line0-00.jpg"},{"index":1,"file":"film/chase/line0-01.jpg"},{"index":2,"file":"film/chase/line0-02.jpg"},{"index":3,"file":"film/chase/line0-03.jpg"},{"index":4,"file":"film/chase/line0-04.jpg"},{"index":5,"file":"film/chase/line0-05.jpg"},{"index":6,"file":"film/chase/line0-06.jpg"},{"index":7,"file":"film/chase/line0-07.jpg"},{"index":8,"file":"film/chase/line0-08.jpg"},{"index":9,"file":"film/chase/line0-09.jpg"},{"index":10,"file":"film/chase/line0-10.jpg"},{"index":11,"file":"film/chase/line0-11.jpg"},{"index":12,"file":"film/chase/line0-12.jpg"},{"index":13,"file":"film/chase/line0-13.jpg"},{"index":14,"file":"film/chase/line0-14.jpg"},{"index":15,"file":"film/chase/line0-15.jpg"}],"frames":253},{"camera":"Director","items":[{"index":0,"file":"film/director/line0-00.jpg"},{"index":1,"file":"film/director/line0-01.jpg"},{"index":2,"file":"film/director/line0-02.jpg"},{"index":3,"file":"film/director/line0-03.jpg"},{"index":4,"file":"film/director/line0-04.jpg"},{"index":5,"file":"film/director/line0-05.jpg"},{"index":6,"file":"film/director/line0-06.jpg"},{"index":7,"file":"film/director/line0-07.jpg"},{"index":8,"file":"film/director/line0-08.jpg"},{"index":9,"file":"film/director/line0-09.jpg"},{"index":10,"file":"film/director/line0-10.jpg"},{"index":11,"file":"film/director/line0-11.jpg"},{"index":12,"file":"film/director/line0-12.jpg"},{"index":13,"file":"film/director/line0-13.jpg"},{"index":14,"file":"film/director/line0-14.jpg"},{"index":15,"file":"film/director/line0-15.jpg"},{"index":16,"file":"film/director/line0-16.jpg"}],"frames":257}]},{"key":"line1","name":"Cerro Alegre","views":[{"camera":"Helmet","items":[{"index":0,"file":"film/line1-00.jpg"},{"index":1,"file":"film/line1-01.jpg"},{"index":2,"file":"film/line1-02.jpg"},{"index":3,"file":"film/line1-03.jpg"},{"index":4,"file":"film/line1-04.jpg"},{"index":5,"file":"film/line1-05.jpg"},{"index":6,"file":"film/line1-06.jpg"},{"index":7,"file":"film/line1-07.jpg"},{"index":8,"file":"film/line1-08.jpg"},{"index":9,"file":"film/line1-09.jpg"}],"frames":157},{"camera":"Chase","items":[{"index":0,"file":"film/chase/line1-00.jpg"},{"index":1,"file":"film/chase/line1-01.jpg"},{"index":2,"file":"film/chase/line1-02.jpg"},{"index":3,"file":"film/chase/line1-03.jpg"},{"index":4,"file":"film/chase/line1-04.jpg"},{"index":5,"file":"film/chase/line1-05.jpg"},{"index":6,"file":"film/chase/line1-06.jpg"},{"index":7,"file":"film/chase/line1-07.jpg"},{"index":8,"file":"film/chase/line1-08.jpg"},{"index":9,"file":"film/chase/line1-09.jpg"}],"frames":157},{"camera":"Director","items":[{"index":0,"file":"film/director/line1-00.jpg"},{"index":1,"file":"film/director/line1-01.jpg"},{"index":2,"file":"film/director/line1-02.jpg"},{"index":3,"file":"film/director/line1-03.jpg"},{"index":4,"file":"film/director/line1-04.jpg"},{"index":5,"file":"film/director/line1-05.jpg"},{"index":6,"file":"film/director/line1-06.jpg"},{"index":7,"file":"film/director/line1-07.jpg"},{"index":8,"file":"film/director/line1-08.jpg"},{"index":9,"file":"film/director/line1-09.jpg"}],"frames":160}]},{"key":"timeline","name":"Timeline","items":[{"file":"timeline/1309_inherited.jpg","caption":"Inherited","time":"13:09"},{"file":"timeline/1316_bike.jpg","caption":"Bike","time":"13:16"},{"file":"timeline/1316_passage.jpg","caption":"Passage","time":"13:16"},{"file":"timeline/1316_release.jpg","caption":"Release","time":"13:16"},{"file":"timeline/1316_stairs.jpg","caption":"Stairs","time":"13:16"},{"file":"timeline/1316_turn.jpg","caption":"Turn","time":"13:16"},{"file":"timeline/1327_alignment.jpg","caption":"Alignment","time":"13:27"},{"file":"timeline/1328_cerro.jpg","caption":"Cerro","time":"13:28"},{"file":"timeline/1329_air.jpg","caption":"Air","time":"13:29"},{"file":"timeline/1329_bocaccio.jpg","caption":"Bocaccio","time":"13:29"},{"file":"timeline/1329_bus.jpg","caption":"Bus","time":"13:29"},{"file":"timeline/1329_home.jpg","caption":"Home","time":"13:29"},{"file":"timeline/1329_pinto.jpg","caption":"Pinto","time":"13:29"},{"file":"timeline/1329_reed.jpg","caption":"Reed","time":"13:29"},{"file":"timeline/1338_district.jpg","caption":"District","time":"13:38"},{"file":"timeline/1338_downhill.jpg","caption":"Downhill","time":"13:38"},{"file":"timeline/1341_bay.jpg","caption":"Bay","time":"13:41"},{"file":"timeline/1341_finish.jpg","caption":"Finish","time":"13:41"},{"file":"timeline/1341_lights.jpg","caption":"Lights","time":"13:41"},{"file":"timeline/1346_switchback.jpg","caption":"Switchback","time":"13:46"},{"file":"timeline/1351_atahualpa.jpg","caption":"Atahualpa","time":"13:51"},{"file":"timeline/1351_cobbles.jpg","caption":"Cobbles","time":"13:51"},{"file":"timeline/1351_deck.jpg","caption":"Deck","time":"13:51"},{"file":"timeline/1357_brisas.jpg","caption":"Brisas","time":"13:57"},{"file":"timeline/1357_calle.jpg","caption":"Calle","time":"13:57"},{"file":"timeline/1357_funicular.jpg","caption":"Funicular","time":"13:57"},{"file":"timeline/1357_pergola.jpg","caption":"Pergola","time":"13:57"},{"file":"timeline/1357_valpo.jpg","caption":"Valpo","time":"13:57"},{"file":"timeline/1406_bocaccio.jpg","caption":"Bocaccio","time":"14:06"},{"file":"timeline/1406_iron.jpg","caption":"Iron","time":"14:06"},{"file":"timeline/1406_mares.jpg","caption":"Mares","time":"14:06"},{"file":"timeline/1406_micro.jpg","caption":"Micro","time":"14:06"},{"file":"timeline/1406_room.jpg","caption":"Room","time":"14:06"},{"file":"timeline/1406_salitre.jpg","caption":"Salitre","time":"14:06"},{"file":"timeline/1406_sprints.jpg","caption":"Sprints","time":"14:06"},{"file":"timeline/1413_anibal.jpg","caption":"Anibal","time":"14:13"},{"file":"timeline/1413_flight.jpg","caption":"Flight","time":"14:13"},{"file":"timeline/1413_hut.jpg","caption":"Hut","time":"14:13"},{"file":"timeline/1413_vista.jpg","caption":"Vista","time":"14:13"},{"file":"timeline/1419_palmas.jpg","caption":"Palmas","time":"14:19"},{"file":"timeline/1419_plaza.jpg","caption":"Plaza","time":"14:19"},{"file":"timeline/1419_riders.jpg","caption":"Riders","time":"14:19"},{"file":"timeline/1420_arco.jpg","caption":"Arco","time":"14:20"},{"file":"timeline/1420_bismarck.jpg","caption":"Bismarck","time":"14:20"},{"file":"timeline/1420_fiesta.jpg","caption":"Fiesta","time":"14:20"},{"file":"timeline/1428_downtown.jpg","caption":"Downtown","time":"14:28"},{"file":"timeline/1428_ghost.jpg","caption":"Ghost","time":"14:28"},{"file":"timeline/1428_maker.jpg","caption":"Maker","time":"14:28"},{"file":"timeline/1428_manzano.jpg","caption":"Manzano","time":"14:28"},{"file":"timeline/1439_lamps.jpg","caption":"Lamps","time":"14:39"},{"file":"timeline/1439_stencil.jpg","caption":"Stencil","time":"14:39"},{"file":"timeline/1439_title.jpg","caption":"Title","time":"14:39"},{"file":"timeline/1446_cultural.jpg","caption":"Cultural","time":"14:46"},{"file":"timeline/1446_cumming.jpg","caption":"Cumming","time":"14:46"},{"file":"timeline/1446_shoulder.jpg","caption":"Shoulder","time":"14:46"},{"file":"timeline/1446_triangular.jpg","caption":"Triangular","time":"14:46"},{"file":"timeline/1456_go.jpg","caption":"Go","time":"14:56"},{"file":"timeline/1456_map.jpg","caption":"Map","time":"14:56"},{"file":"timeline/1456_phone.jpg","caption":"Phone","time":"14:56"},{"file":"timeline/1456_right.jpg","caption":"Right","time":"14:56"},{"file":"timeline/1456_stairs.jpg","caption":"Stairs","time":"14:56"},{"file":"timeline/1457_terraza.jpg","caption":"Terraza","time":"14:57"},{"file":"timeline/1507_bike.jpg","caption":"Bike","time":"15:07"},{"file":"timeline/1507_lights.jpg","caption":"Lights","time":"15:07"},{"file":"timeline/1507_map.jpg","caption":"Map","time":"15:07"},{"file":"timeline/1507_pause.jpg","caption":"Pause","time":"15:07"},{"file":"timeline/1507_pedal.jpg","caption":"Pedal","time":"15:07"},{"file":"timeline/1507_second.jpg","caption":"Second","time":"15:07"},{"file":"timeline/1507_start.jpg","caption":"Start","time":"15:07"},{"file":"timeline/1507_title.jpg","caption":"Title","time":"15:07"},{"file":"timeline/1508_final.jpg","caption":"Final","time":"15:08"},{"file":"timeline/1508_format.jpg","caption":"Format","time":"15:08"},{"file":"timeline/1508_replay.jpg","caption":"Replay","time":"15:08"},{"file":"timeline/1508_warmup.jpg","caption":"Warmup","time":"15:08"},{"file":"timeline/1513_aerial.jpg","caption":"Aerial","time":"15:13"},{"file":"timeline/1513_clock.jpg","caption":"Clock","time":"15:13"},{"file":"timeline/1513_small.jpg","caption":"Small","time":"15:13"},{"file":"timeline/1513_tele.jpg","caption":"Tele","time":"15:13"},{"file":"timeline/1530_crash.jpg","caption":"Crash","time":"15:30"},{"file":"timeline/1530_door.jpg","caption":"Door","time":"15:30"},{"file":"timeline/1530_scrape.jpg","caption":"Scrape","time":"15:30"},{"file":"timeline/1530_terrace.jpg","caption":"Terrace","time":"15:30"},{"file":"timeline/1532_pad.jpg","caption":"Pad","time":"15:32"},{"file":"timeline/1537_depot.jpg","caption":"Depot","time":"15:37"},{"file":"timeline/1537_manzo.jpg","caption":"Manzo","time":"15:37"},{"file":"timeline/1537_reed.jpg","caption":"Reed","time":"15:37"},{"file":"timeline/1541_apex.jpg","caption":"Apex","time":"15:41"},{"file":"timeline/1541_bocaccio.jpg","caption":"Bocaccio","time":"15:41"},{"file":"timeline/1541_front.jpg","caption":"Front","time":"15:41"},{"file":"timeline/1541_montt.jpg","caption":"Montt","time":"15:41"},{"file":"timeline/1551_crowd.jpg","caption":"Crowd","time":"15:51"},{"file":"timeline/1551_gloves.jpg","caption":"Gloves","time":"15:51"},{"file":"timeline/1551_home.jpg","caption":"Home","time":"15:51"},{"file":"timeline/1551_overhead.jpg","caption":"Overhead","time":"15:51"},{"file":"timeline/1551_sectors.jpg","caption":"Sectors","time":"15:51"},{"file":"timeline/1551_velocity.jpg","caption":"Velocity","time":"15:51"},{"file":"timeline/1600_alegre.jpg","caption":"Alegre","time":"16:00"},{"file":"timeline/1601_templeman.jpg","caption":"Templeman","time":"16:01"},{"file":"timeline/1609_choose.jpg","caption":"Choose","time":"16:09"},{"file":"timeline/1609_front.jpg","caption":"Front","time":"16:09"},{"file":"timeline/1609_mount.jpg","caption":"Mount","time":"16:09"},{"file":"timeline/1609_paper.jpg","caption":"Paper","time":"16:09"},{"file":"timeline/1609_salon.jpg","caption":"Salon","time":"16:09"},{"file":"timeline/1609_wall.jpg","caption":"Wall","time":"16:09"},{"file":"timeline/1620_column.jpg","caption":"Column","time":"16:20"},{"file":"timeline/1620_muelle.jpg","caption":"Muelle","time":"16:20"},{"file":"timeline/1620_prat.jpg","caption":"Prat","time":"16:20"},{"file":"timeline/1628_cruce.jpg","caption":"Cruce","time":"16:28"},{"file":"timeline/1628_feria.jpg","caption":"Feria","time":"16:28"},{"file":"timeline/1628_launch.jpg","caption":"Launch","time":"16:28"},{"file":"timeline/1628_mercado.jpg","caption":"Mercado","time":"16:28"},{"file":"timeline/1628_muelle.jpg","caption":"Muelle","time":"16:28"},{"file":"timeline/1637_aerial.jpg","caption":"Aerial","time":"16:37"},{"file":"timeline/1637_azul.jpg","caption":"Azul","time":"16:37"},{"file":"timeline/1637_bridge.jpg","caption":"Bridge","time":"16:37"},{"file":"timeline/1637_mirada.jpg","caption":"Mirada","time":"16:37"},{"file":"timeline/1637_pairs.jpg","caption":"Pairs","time":"16:37"},{"file":"timeline/1637_prat.jpg","caption":"Prat","time":"16:37"},{"file":"timeline/1637_roof.jpg","caption":"Roof","time":"16:37"},{"file":"timeline/1637_sides.jpg","caption":"Sides","time":"16:37"},{"file":"timeline/1637_steps.jpg","caption":"Steps","time":"16:37"},{"file":"timeline/1637_then.jpg","caption":"Then","time":"16:37"},{"file":"timeline/1637_turnout.jpg","caption":"Turnout","time":"16:37"},{"file":"timeline/1647_light.jpg","caption":"Light","time":"16:47"},{"file":"timeline/1647_sol.jpg","caption":"Sol","time":"16:47"},{"file":"timeline/1647_sombra.jpg","caption":"Sombra","time":"16:47"},{"file":"timeline/1652_carta.jpg","caption":"Carta","time":"16:52"},{"file":"timeline/1652_hut.jpg","caption":"Hut","time":"16:52"},{"file":"timeline/1652_rosa.jpg","caption":"Rosa","time":"16:52"},{"file":"timeline/1653_caer.jpg","caption":"Caer","time":"16:53"},{"file":"timeline/1653_lampe.jpg","caption":"Lampe","time":"16:53"},{"file":"timeline/1653_oeste.jpg","caption":"Oeste","time":"16:53"},{"file":"timeline/1653_pintura.jpg","caption":"Pintura","time":"16:53"},{"file":"timeline/1653_tarde.jpg","caption":"Tarde","time":"16:53"},{"file":"timeline/1653_ventana.jpg","caption":"Ventana","time":"16:53"},{"file":"timeline/1659_apex.jpg","caption":"Apex","time":"16:59"},{"file":"timeline/1659_balanced.jpg","caption":"Balanced","time":"16:59"},{"file":"timeline/1659_bars.jpg","caption":"Bars","time":"16:59"},{"file":"timeline/1659_chase.jpg","caption":"Chase","time":"16:59"},{"file":"timeline/1659_darkroom.jpg","caption":"Darkroom","time":"16:59"},{"file":"timeline/1659_entrance.jpg","caption":"Entrance","time":"16:59"},{"file":"timeline/1659_flight.jpg","caption":"Flight","time":"16:59"},{"file":"timeline/1659_high.jpg","caption":"High","time":"16:59"},{"file":"timeline/1659_low.jpg","caption":"Low","time":"16:59"},{"file":"timeline/1659_medium.jpg","caption":"Medium","time":"16:59"},{"file":"timeline/1659_ramp.jpg","caption":"Ramp","time":"16:59"},{"file":"timeline/1659_slot.jpg","caption":"Slot","time":"16:59"},{"file":"timeline/1707_229m.jpg","caption":"229m","time":"17:07"},{"file":"timeline/1707_363m.jpg","caption":"363m","time":"17:07"},{"file":"timeline/1707_618m.jpg","caption":"618m","time":"17:07"},{"file":"timeline/1707_930m.jpg","caption":"930m","time":"17:07"},{"file":"timeline/1707_daily.jpg","caption":"Daily","time":"17:07"},{"file":"timeline/1707_ghost.jpg","caption":"Ghost","time":"17:07"},{"file":"timeline/1707_results.jpg","caption":"Results","time":"17:07"},{"file":"timeline/1718_bus.jpg","caption":"Bus","time":"17:18"},{"file":"timeline/1718_kerb.jpg","caption":"Kerb","time":"17:18"},{"file":"timeline/1718_terraces.jpg","caption":"Terraces","time":"17:18"},{"file":"timeline/1724_mural.jpg","caption":"Mural","time":"17:24"},{"file":"timeline/1724_parked.jpg","caption":"Parked","time":"17:24"},{"file":"timeline/1724_rejoin.jpg","caption":"Rejoin","time":"17:24"},{"file":"timeline/1728_calendar.jpg","caption":"Calendar","time":"17:28"},{"file":"timeline/1728_lesson_0.jpg","caption":"Lesson 0","time":"17:28"},{"file":"timeline/1728_lesson_1.jpg","caption":"Lesson 1","time":"17:28"},{"file":"timeline/1728_lesson_2.jpg","caption":"Lesson 2","time":"17:28"},{"file":"timeline/1728_lesson_3.jpg","caption":"Lesson 3","time":"17:28"},{"file":"timeline/1728_post.jpg","caption":"Post","time":"17:28"},{"file":"timeline/1728_reed.jpg","caption":"Reed","time":"17:28"},{"file":"timeline/1730_canto.jpg","caption":"Canto","time":"17:30"},{"file":"timeline/1730_claro.jpg","caption":"Claro","time":"17:30"},{"file":"timeline/1739_afiches.jpg","caption":"Afiches","time":"17:39"},{"file":"timeline/1739_chapa.jpg","caption":"Chapa","time":"17:39"},{"file":"timeline/1739_galvez.jpg","caption":"Galvez","time":"17:39"},{"file":"timeline/1739_ladrillo.jpg","caption":"Ladrillo","time":"17:39"},{"file":"timeline/1739_manzo.jpg","caption":"Manzo","time":"17:39"},{"file":"timeline/1739_piedras.jpg","caption":"Piedras","time":"17:39"},{"file":"timeline/1739_reed.jpg","caption":"Reed","time":"17:39"},{"file":"timeline/1739_riel.jpg","caption":"Riel","time":"17:39"},{"file":"timeline/1746_debut_0.jpg","caption":"Debut 0","time":"17:46"},{"file":"timeline/1746_debut_1.jpg","caption":"Debut 1","time":"17:46"},{"file":"timeline/1746_debut_2.jpg","caption":"Debut 2","time":"17:46"},{"file":"timeline/1746_debut_3.jpg","caption":"Debut 3","time":"17:46"},{"file":"timeline/1746_debut_4.jpg","caption":"Debut 4","time":"17:46"},{"file":"timeline/1746_debut_5.jpg","caption":"Debut 5","time":"17:46"},{"file":"timeline/1746_galvez.jpg","caption":"Galvez","time":"17:46"},{"file":"timeline/1800_cerros.jpg","caption":"Cerros","time":"18:00"},{"file":"timeline/1800_recovery.jpg","caption":"Recovery","time":"18:00"},{"file":"timeline/1800_templeman.jpg","caption":"Templeman","time":"18:00"},{"file":"timeline/1803_keyboard.jpg","caption":"Keyboard","time":"18:03"},{"file":"timeline/1803_reed.jpg","caption":"Reed","time":"18:03"},{"file":"timeline/1805_race.jpg","caption":"Race","time":"18:05"},{"file":"timeline/1805_turn.jpg","caption":"Turn","time":"18:05"},{"file":"timeline/1810_legs.jpg","caption":"Legs","time":"18:10"},{"file":"timeline/1810_sectors.jpg","caption":"Sectors","time":"18:10"},{"file":"timeline/1815_barrio.jpg","caption":"Barrio","time":"18:15"},{"file":"timeline/1815_hands.jpg","caption":"Hands","time":"18:15"},{"file":"timeline/1815_lanes.jpg","caption":"Lanes","time":"18:15"},{"file":"timeline/1815_plaza.jpg","caption":"Plaza","time":"18:15"},{"file":"timeline/1815_reed.jpg","caption":"Reed","time":"18:15"},{"file":"timeline/1815_steel.jpg","caption":"Steel","time":"18:15"},{"file":"timeline/1815_terrace.jpg","caption":"Terrace","time":"18:15"},{"file":"timeline/1815_whale.jpg","caption":"Whale","time":"18:15"},{"file":"timeline/1823_alley.jpg","caption":"Alley","time":"18:23"},{"file":"timeline/1823_banked.jpg","caption":"Banked","time":"18:23"},{"file":"timeline/1823_interior.jpg","caption":"Interior","time":"18:23"},{"file":"timeline/1823_paparazzi.jpg","caption":"Paparazzi","time":"18:23"},{"file":"timeline/1823_takeoff.jpg","caption":"Takeoff","time":"18:23"},{"file":"timeline/1826_again.jpg","caption":"Again","time":"18:26"},{"file":"timeline/1826_drill.jpg","caption":"Drill","time":"18:26"},{"file":"timeline/1826_sector.jpg","caption":"Sector","time":"18:26"},{"file":"timeline/1827_aduana.jpg","caption":"Aduana","time":"18:27"},{"file":"timeline/1827_azul.jpg","caption":"Azul","time":"18:27"},{"file":"timeline/1827_muelle.jpg","caption":"Muelle","time":"18:27"},{"file":"timeline/1835_giro.jpg","caption":"Giro","time":"18:35"},{"file":"timeline/1835_gradas.jpg","caption":"Gradas","time":"18:35"},{"file":"timeline/1835_paseo.jpg","caption":"Paseo","time":"18:35"},{"file":"timeline/1835_puerto.jpg","caption":"Puerto","time":"18:35"},{"file":"timeline/1843_alegre.jpg","caption":"Alegre","time":"18:43"},{"file":"timeline/1843_carcel.jpg","caption":"Carcel","time":"18:43"},{"file":"timeline/1848_release.jpg","caption":"Release","time":"18:48"},{"file":"timeline/1854_film.jpg","caption":"Film","time":"18:54"},{"file":"timeline/1858_door.jpg","caption":"Door","time":"18:58"},{"file":"timeline/1859_exit.jpg","caption":"Exit","time":"18:59"},{"file":"timeline/1900_comparison.jpg","caption":"Comparison","time":"19:00"},{"file":"timeline/1900_wall.jpg","caption":"Wall","time":"19:00"},{"file":"timeline/1902_firstflight.jpg","caption":"Firstflight","time":"19:02"},{"file":"timeline/1903_garages.jpg","caption":"Garages","time":"19:03"},{"file":"timeline/1905_descanso.jpg","caption":"Descanso","time":"19:05"},{"file":"timeline/1905_session.jpg","caption":"Session","time":"19:05"},{"file":"timeline/1906_mapa.jpg","caption":"Mapa","time":"19:06"},{"file":"timeline/1906_valparaiso.jpg","caption":"Valparaiso","time":"19:06"},{"file":"timeline/1907_alegre.jpg","caption":"Alegre","time":"19:07"}]}])</script>
+</body>
+</html>

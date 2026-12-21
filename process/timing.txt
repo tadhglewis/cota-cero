@@ -1,0 +1,56 @@
+2026-12-21 13:08:10 RUN start, budget 360 min, deadline 2026-12-21 19:08:09
+2026-12-21 13:08:10 session 1: new thread, 359 min left
+2026-12-21 13:18:10 snapshot 1 1e3686e
+2026-12-21 13:19:10 session 1 exit 0 thread 01a29700-0527-71a1-a192-45aaaa883ac9
+2026-12-21 13:19:11 STOP file found
+2026-12-21 13:19:12 RUN end, elapsed 11 min, sessions 1
+2026-12-21 13:19:23 RUN restart with changed brief (real map), same deadline 2026-12-21 19:08:10
+2026-12-21 13:19:24 session 2: resume 01a29700-0527-71a1-a192-45aaaa883ac9, 348 min left
+2026-12-21 13:19:24 session 2 exit 1
+2026-12-21 13:19:45 session 3: resume 01a29700-0527-71a1-a192-45aaaa883ac9, 348 min left
+2026-12-21 13:19:46 session 3 exit 1
+2026-12-21 13:20:06 session 4: resume 01a29700-0527-71a1-a192-45aaaa883ac9, 348 min left
+2026-12-21 13:20:07 session 4 exit 1
+2026-12-21 13:20:28 three sessions in a row ended within 2 minutes, giving up (see logs)
+2026-12-21 13:20:29 RUN end, elapsed 12 min, sessions 4
+2026-12-21 13:21:23 RUN restart with changed brief (real map), same deadline 2026-12-21 19:08:10
+2026-12-21 13:21:23 session 2: resume 01a29700-0527-71a1-a192-45aaaa883ac9, 346 min left
+2026-12-21 13:31:23 snapshot 1 c44733c
+2026-12-21 13:41:24 snapshot 2 0415c3d
+2026-12-21 13:51:25 snapshot 3 715d43f
+2026-12-21 14:01:25 snapshot 4 97bf52c
+2026-12-21 14:11:26 snapshot 5 04461c3
+2026-12-21 14:21:27 snapshot 6 6e4d7af
+2026-12-21 14:31:27 snapshot 7 67a935f
+2026-12-21 14:41:28 snapshot 8 919c0ec
+2026-12-21 14:51:29 snapshot 9 fbfd96e
+2026-12-21 15:01:29 snapshot 10 e78565c
+2026-12-21 15:11:30 snapshot 11 f223a99
+2026-12-21 15:21:31 snapshot 12 30ef60f
+2026-12-21 15:31:31 snapshot 13 7a0e5d9
+2026-12-21 15:41:32 snapshot 14 0a5a95d
+2026-12-21 15:51:32 snapshot 15 b6f8b07
+2026-12-21 16:01:33 snapshot 16 7c55b25
+2026-12-21 16:11:34 snapshot 17 46009d0
+2026-12-21 16:21:34 snapshot 18 45170a1
+2026-12-21 16:31:35 snapshot 19 97d0756
+2026-12-21 16:41:36 snapshot 20 caab9ab
+2026-12-21 16:51:37 snapshot 21 dc11a2e
+2026-12-21 17:01:38 snapshot 22 316e244
+2026-12-21 17:11:38 snapshot 23 3158edf
+2026-12-21 17:21:39 snapshot 24 b35c861
+2026-12-21 17:31:40 snapshot 25 60d4c38
+2026-12-21 17:41:41 snapshot 26 2b42307
+2026-12-21 17:51:41 snapshot 27 54493af
+2026-12-21 18:01:42 snapshot 28 3c355ad
+2026-12-21 18:11:43 snapshot 29 dd65f45
+2026-12-21 18:21:44 snapshot 30 01bb129
+2026-12-21 18:31:45 snapshot 31 5c7d67b
+2026-12-21 18:41:46 snapshot 32 e0bb07c
+2026-12-21 18:51:48 snapshot 33 015f737
+2026-12-21 19:01:55 snapshot 34 d913114
+2026-12-21 19:08:12 session 2 exit 0
+"type":"error","message":"Reconnecting... 1/5 (Selected model is at capacity. Please try a different model.)"
+"usage":{"input_tokens":251192364,"cached_input_tokens":248297710,"cache_write_input_tokens":0,"output_tokens":480167,"reasoning_output_tokens":79678}
+2026-12-21 19:08:13 less than 7 min left, ending
+2026-12-21 19:08:14 RUN end, elapsed 360 min, sessions 2

@@ -1,0 +1,1616 @@
+[
+  {
+    "ok": true,
+    "console": [],
+    "errors": [],
+    "shots": [
+      "out/verification/keyboard/keyboard-0-warmup-daily.jpg",
+      "out/verification/keyboard/keyboard-0-warmup-198m.jpg",
+      "out/verification/keyboard/keyboard-0-warmup-1247m.jpg",
+      "out/verification/keyboard/keyboard-0-warmup-1644m.jpg",
+      "out/verification/keyboard/keyboard-0-warmup-results.jpg",
+      "out/verification/keyboard/keyboard-0-race-198m.jpg",
+      "out/verification/keyboard/keyboard-0-race-1247m.jpg",
+      "out/verification/keyboard/keyboard-0-race-1644m.jpg",
+      "out/verification/keyboard/keyboard-0-race-results.jpg",
+      "out/verification/keyboard/keyboard-0-reload-ghost.jpg"
+    ],
+    "ms": 99813,
+    "passed": true,
+    "sectionNavigation": true,
+    "runs": [
+      {
+        "device": "keyboard",
+        "mode": "warmup",
+        "course": "Cerro Cárcel",
+        "section": 0,
+        "beginner": false,
+        "seed": 0,
+        "lag": 0.155,
+        "rate": 3,
+        "samples": 2529,
+        "corrections": 292,
+        "maxContacts": 0,
+        "maxSkid": 0.88,
+        "maxPreload": 0.74,
+        "inputs": {
+          "pedal": 1943,
+          "rear": 3,
+          "steer": 763,
+          "shift": 254,
+          "grab": 54,
+          "front": 144,
+          "pump": 5
+        },
+        "presses": {
+          "KeyW": 34,
+          "KeyR": 1,
+          "ShiftLeft": 1,
+          "KeyD": 86,
+          "KeyQ": 8,
+          "KeyA": 83,
+          "KeyJ": 7,
+          "KeyS": 15,
+          "Space": 1,
+          "KeyU": 1
+        },
+        "time": 126.38883003508114,
+        "s": 1716.379307191797,
+        "intro": true,
+        "camera": "helmet",
+        "retriesLocked": true,
+        "countdown": [
+          3,
+          2,
+          1
+        ],
+        "assist": 0.6,
+        "notes": [
+          [
+            16.74,
+            237.6,
+            59,
+            "right",
+            "46 m"
+          ],
+          [
+            19.54,
+            278.8,
+            42,
+            "right",
+            "5 m BRAKE"
+          ],
+          [
+            19.68,
+            280.3,
+            40,
+            "right",
+            "4 m"
+          ],
+          [
+            21.79,
+            297.5,
+            30,
+            "left",
+            "20 m"
+          ],
+          [
+            26.04,
+            341.7,
+            45,
+            "jump",
+            "36+ km/h 32 M"
+          ],
+          [
+            28.34,
+            373.2,
+            50,
+            "clear",
+            ""
+          ],
+          [
+            33.28,
+            442.1,
+            54,
+            "right",
+            "43 m"
+          ],
+          [
+            37.69,
+            498,
+            34,
+            "left",
+            "17 m"
+          ],
+          [
+            40.78,
+            530.5,
+            35,
+            "clear",
+            ""
+          ],
+          [
+            42.94,
+            556.7,
+            50,
+            "right",
+            "39 m"
+          ],
+          [
+            47.39,
+            611.9,
+            37,
+            "left",
+            "20 m"
+          ],
+          [
+            51.13,
+            657.7,
+            43,
+            "clear",
+            ""
+          ],
+          [
+            59.18,
+            783.9,
+            62,
+            "jump",
+            "42+ km/h 44 M"
+          ],
+          [
+            61.84,
+            827.1,
+            52,
+            "clear",
+            ""
+          ],
+          [
+            68.68,
+            942.9,
+            68,
+            "left",
+            "54 m"
+          ],
+          [
+            73.68,
+            1021.9,
+            47,
+            "clear",
+            ""
+          ],
+          [
+            76.93,
+            1065.7,
+            50,
+            "left",
+            "40 m"
+          ],
+          [
+            81.19,
+            1122.4,
+            49,
+            "clear",
+            ""
+          ],
+          [
+            81.38,
+            1125,
+            49,
+            "left",
+            "39 m"
+          ],
+          [
+            86.93,
+            1194.1,
+            45,
+            "right then left",
+            "34 m"
+          ],
+          [
+            89.98,
+            1233.3,
+            46,
+            "right then left",
+            "22 km/h BRAKE"
+          ],
+          [
+            90.38,
+            1238.2,
+            42,
+            "left then right",
+            "10 m BRAKE"
+          ],
+          [
+            91.23,
+            1246,
+            23,
+            "left then right",
+            "3 m"
+          ],
+          [
+            92.63,
+            1255.6,
+            23,
+            "right",
+            "1 m"
+          ],
+          [
+            94.58,
+            1272.5,
+            36,
+            "clear",
+            ""
+          ],
+          [
+            95.93,
+            1287,
+            42,
+            "right",
+            "34 m"
+          ],
+          [
+            100.48,
+            1342.4,
+            45,
+            "clear",
+            ""
+          ],
+          [
+            106.53,
+            1428.2,
+            51,
+            "left",
+            "41 m"
+          ],
+          [
+            110.68,
+            1487.7,
+            52,
+            "jump",
+            "34+ km/h 37 M"
+          ],
+          [
+            113.08,
+            1524.3,
+            55,
+            "clear",
+            ""
+          ],
+          [
+            120.78,
+            1640.2,
+            59,
+            "right",
+            "46 m"
+          ],
+          [
+            120.88,
+            1641.7,
+            48,
+            "clear",
+            ""
+          ],
+          [
+            121.38,
+            1648.4,
+            48,
+            "right",
+            "38 m"
+          ],
+          [
+            125.63,
+            1706,
+            50,
+            "clear",
+            ""
+          ]
+        ],
+        "daily": {
+          "date": "2026-12-21",
+          "target": 134.81530294929547,
+          "best": 126.38883003508114,
+          "won": true,
+          "delta": -8.426,
+          "beat": true
+        },
+        "clock": "2:06.389",
+        "splits": [
+          13.535471797908274,
+          23.16691160434576,
+          32.131559098784756,
+          42.14253518838413,
+          54.1232982261486,
+          74.82977334705845,
+          87.16337926819598,
+          97.39507512263093,
+          109.05004212492601,
+          117.29794124762816,
+          126.38883003508114
+        ],
+        "leader": [
+          0.139,
+          1.516,
+          2.149,
+          4.178,
+          6.321,
+          7.229,
+          8.091,
+          9.153,
+          9.693,
+          9.729,
+          9.809
+        ],
+        "place": 7,
+        "riders": 16,
+        "medal": 2,
+        "best": 126.38883003508114,
+        "crashes": 0,
+        "brushes": 0,
+        "maxSpeed": 75.8,
+        "style": [
+          "nohand",
+          "nohand",
+          "tailwhip",
+          "nohand",
+          "nohand",
+          "nohand",
+          "nohand",
+          "nohand"
+        ],
+        "landings": [
+          [
+            162,
+            1.32,
+            "heavy"
+          ],
+          [
+            390,
+            1.27,
+            "clean"
+          ],
+          [
+            847,
+            1.42,
+            "clean"
+          ],
+          [
+            1107,
+            1.18,
+            "heavy"
+          ],
+          [
+            1529,
+            0.35,
+            "clean"
+          ],
+          [
+            1557,
+            1.21,
+            "heavy"
+          ],
+          [
+            1641,
+            1.08,
+            "heavy"
+          ],
+          [
+            1678,
+            0.61,
+            "clean"
+          ]
+        ],
+        "hits": [],
+        "passed": true,
+        "native": [
+          "ArrowDown",
+          "Enter",
+          "ArrowUp",
+          "ArrowUp",
+          "ArrowUp",
+          "Enter",
+          "ArrowDown",
+          "ArrowDown",
+          "ArrowDown",
+          "Enter",
+          "KeyD",
+          "KeyS",
+          "KeyW"
+        ],
+        "screen": "results",
+        "done": true
+      },
+      {
+        "device": "keyboard",
+        "mode": "race",
+        "course": "Cerro Cárcel",
+        "section": 0,
+        "beginner": false,
+        "seed": 0,
+        "lag": 0.155,
+        "rate": 3,
+        "samples": 2528,
+        "corrections": 259,
+        "maxContacts": 0,
+        "maxSkid": 0.88,
+        "maxPreload": 0.83,
+        "inputs": {
+          "pedal": 1952,
+          "rear": 3,
+          "steer": 636,
+          "shift": 246,
+          "grab": 55,
+          "front": 143,
+          "pump": 6
+        },
+        "presses": {
+          "Enter": 1,
+          "KeyW": 35,
+          "KeyR": 1,
+          "ShiftLeft": 1,
+          "KeyD": 78,
+          "KeyQ": 8,
+          "KeyA": 62,
+          "KeyJ": 7,
+          "KeyS": 16,
+          "Space": 1,
+          "KeyU": 1
+        },
+        "time": 126.35068749097599,
+        "s": 1716.379307191797,
+        "camera": "helmet",
+        "retriesLocked": true,
+        "countdown": [
+          3,
+          2,
+          1
+        ],
+        "assist": 0.6,
+        "notes": [
+          [
+            16.68,
+            237.2,
+            59,
+            "right",
+            "47 m"
+          ],
+          [
+            21.63,
+            297.4,
+            30,
+            "left",
+            "20 m"
+          ],
+          [
+            25.93,
+            342,
+            45,
+            "jump",
+            "36+ km/h 31 M"
+          ],
+          [
+            28.23,
+            373.3,
+            49,
+            "clear",
+            ""
+          ],
+          [
+            33.18,
+            442.5,
+            54,
+            "right",
+            "42 m"
+          ],
+          [
+            37.63,
+            498.1,
+            33,
+            "left",
+            "17 m"
+          ],
+          [
+            40.73,
+            530.7,
+            39,
+            "clear",
+            ""
+          ],
+          [
+            42.68,
+            555.6,
+            51,
+            "right",
+            "41 m"
+          ],
+          [
+            45.13,
+            590.8,
+            45,
+            "right",
+            "5 m BRAKE"
+          ],
+          [
+            45.18,
+            591.5,
+            43,
+            "right",
+            "5 m"
+          ],
+          [
+            47.08,
+            611.5,
+            38,
+            "left",
+            "20 m"
+          ],
+          [
+            50.83,
+            657.3,
+            43,
+            "clear",
+            ""
+          ],
+          [
+            58.88,
+            783.7,
+            62,
+            "jump",
+            "42+ km/h 44 M"
+          ],
+          [
+            61.58,
+            827.5,
+            52,
+            "clear",
+            ""
+          ],
+          [
+            68.38,
+            942.6,
+            68,
+            "left",
+            "54 m"
+          ],
+          [
+            73.43,
+            1021.6,
+            47,
+            "clear",
+            ""
+          ],
+          [
+            76.68,
+            1065.8,
+            51,
+            "left",
+            "40 m"
+          ],
+          [
+            80.93,
+            1122.2,
+            48,
+            "clear",
+            ""
+          ],
+          [
+            81.13,
+            1124.9,
+            49,
+            "left",
+            "39 m"
+          ],
+          [
+            86.73,
+            1193.9,
+            44,
+            "right then left",
+            "34 m"
+          ],
+          [
+            89.83,
+            1233.4,
+            46,
+            "right then left",
+            "22 km/h BRAKE"
+          ],
+          [
+            90.23,
+            1238.4,
+            43,
+            "left then right",
+            "10 m BRAKE"
+          ],
+          [
+            91.08,
+            1246.3,
+            23,
+            "left then right",
+            "2 m"
+          ],
+          [
+            92.63,
+            1255.4,
+            22,
+            "right",
+            "1 m"
+          ],
+          [
+            94.58,
+            1272.4,
+            37,
+            "clear",
+            ""
+          ],
+          [
+            95.93,
+            1287,
+            42,
+            "right",
+            "34 m"
+          ],
+          [
+            100.48,
+            1342.7,
+            44,
+            "clear",
+            ""
+          ],
+          [
+            106.53,
+            1428.4,
+            51,
+            "left",
+            "41 m"
+          ],
+          [
+            110.63,
+            1487.3,
+            52,
+            "jump",
+            "34+ km/h 37 M"
+          ],
+          [
+            113.08,
+            1524.7,
+            55,
+            "clear",
+            ""
+          ],
+          [
+            120.73,
+            1639.8,
+            59,
+            "right",
+            "47 m"
+          ],
+          [
+            120.83,
+            1641.3,
+            49,
+            "clear",
+            ""
+          ],
+          [
+            121.38,
+            1648.7,
+            48,
+            "right",
+            "38 m"
+          ],
+          [
+            125.58,
+            1705.8,
+            50,
+            "clear",
+            ""
+          ]
+        ],
+        "daily": {
+          "date": "2026-12-21",
+          "target": 134.81530294929547,
+          "best": 126.35068749097599,
+          "won": true,
+          "delta": -8.464,
+          "beat": true
+        },
+        "clock": "2:06.351",
+        "splits": [
+          13.527951234218849,
+          23.015284005433887,
+          32.000200463803665,
+          41.992097769849856,
+          53.836329714442144,
+          74.58733563598818,
+          86.98679922565074,
+          97.4196766116875,
+          109.03108108238708,
+          117.2780707334223,
+          126.35068749097599
+        ],
+        "leader": [
+          0.132,
+          1.364,
+          2.017,
+          4.027,
+          6.034,
+          6.986,
+          7.915,
+          9.178,
+          9.674,
+          9.709,
+          9.771
+        ],
+        "place": 7,
+        "riders": 16,
+        "medal": 2,
+        "best": 126.35068749097599,
+        "crashes": 0,
+        "brushes": 0,
+        "maxSpeed": 75.8,
+        "style": [
+          "nohand",
+          "nohand",
+          "tailwhip",
+          "nohand",
+          "nohand",
+          "nohand",
+          "nohand",
+          "nohand"
+        ],
+        "landings": [
+          [
+            162,
+            1.32,
+            "heavy"
+          ],
+          [
+            390,
+            1.27,
+            "clean"
+          ],
+          [
+            847,
+            1.42,
+            "clean"
+          ],
+          [
+            1107,
+            1.19,
+            "heavy"
+          ],
+          [
+            1529,
+            0.35,
+            "clean"
+          ],
+          [
+            1557,
+            1.21,
+            "heavy"
+          ],
+          [
+            1641,
+            1.08,
+            "heavy"
+          ],
+          [
+            1678,
+            0.61,
+            "clean"
+          ]
+        ],
+        "hits": [],
+        "passed": true,
+        "native": [
+          "ArrowDown",
+          "Enter",
+          "ArrowUp",
+          "ArrowUp",
+          "ArrowUp",
+          "Enter",
+          "ArrowDown",
+          "ArrowDown",
+          "ArrowDown",
+          "Enter",
+          "KeyD",
+          "KeyS",
+          "KeyW"
+        ],
+        "screen": "results",
+        "done": true
+      },
+      {
+        "device": "keyboard",
+        "mode": "reload",
+        "course": "Cerro Cárcel",
+        "section": 0,
+        "beginner": false,
+        "seed": 0,
+        "lag": 0.155,
+        "rate": 3,
+        "samples": 2,
+        "corrections": 0,
+        "maxContacts": 0,
+        "maxSkid": 0,
+        "maxPreload": 0,
+        "inputs": {
+          "pedal": 2
+        },
+        "presses": {
+          "KeyW": 1
+        },
+        "time": 2.1583333333333283,
+        "s": 0.0032374450808008086,
+        "camera": "helmet",
+        "countdown": [
+          3,
+          2,
+          1
+        ],
+        "assist": 0.6,
+        "dailyBest": 126.35068749097599,
+        "best": 126.35068749097599,
+        "ghostFrames": 3117,
+        "delta": 2.136,
+        "finishes": 2,
+        "passed": true,
+        "native": [
+          "Enter",
+          "Enter"
+        ],
+        "screen": "ride",
+        "done": true
+      }
+    ],
+    "replay": {
+      "at": 10.008333333333358,
+      "passed": true
+    }
+  },
+  {
+    "ok": true,
+    "console": [],
+    "errors": [],
+    "shots": [
+      "out/verification/gamepad/pad-1-chase-practice-176m.jpg",
+      "out/verification/gamepad/pad-1-chase-practice-451m.jpg",
+      "out/verification/gamepad/pad-1-chase-practice-576m.jpg",
+      "out/verification/gamepad/pad-1-chase-practice-882m.jpg",
+      "out/verification/gamepad/pad-1-chase-practice-results.jpg",
+      "out/verification/gamepad/pad-1-chase-reload-ghost.jpg"
+    ],
+    "ms": 97261,
+    "passed": true,
+    "runs": [
+      {
+        "device": "pad",
+        "mode": "practice",
+        "course": "Cerro Alegre",
+        "section": 0,
+        "beginner": false,
+        "seed": 0,
+        "lag": 0.155,
+        "rate": 1,
+        "samples": 4726,
+        "corrections": 234,
+        "maxContacts": 0,
+        "maxSkid": 0.81,
+        "maxPreload": 0,
+        "inputs": {
+          "steer": 2565,
+          "front": 505,
+          "pedal": 3929,
+          "rear": 14,
+          "shift": 553,
+          "grab": 63
+        },
+        "presses": {},
+        "time": 78.71280245240992,
+        "s": 993.1372418121775,
+        "camera": "chase",
+        "intro": true,
+        "countdown": [
+          3,
+          2,
+          1
+        ],
+        "assist": 0.6,
+        "notes": [
+          [
+            20.06,
+            277,
+            54,
+            "left",
+            "43 m"
+          ],
+          [
+            24.69,
+            334.5,
+            36,
+            "clear",
+            ""
+          ],
+          [
+            28.91,
+            388.3,
+            53,
+            "right",
+            "42 m"
+          ],
+          [
+            33.51,
+            440.4,
+            29,
+            "right then left",
+            "19 m"
+          ],
+          [
+            34.87,
+            453.2,
+            37,
+            "right then left",
+            "7 m 煞車"
+          ],
+          [
+            35.24,
+            456.6,
+            30,
+            "right then left",
+            "3 m"
+          ],
+          [
+            36.56,
+            466.1,
+            26,
+            "left",
+            "1 m"
+          ],
+          [
+            37.42,
+            472.9,
+            28,
+            "clear",
+            ""
+          ],
+          [
+            37.64,
+            474.6,
+            29,
+            "left",
+            "24 m"
+          ],
+          [
+            39.59,
+            492.7,
+            38,
+            "left",
+            "5 m 煞車"
+          ],
+          [
+            40.46,
+            502,
+            34,
+            "left",
+            "32 km/h"
+          ],
+          [
+            42.31,
+            516.7,
+            30,
+            "clear",
+            ""
+          ],
+          [
+            43.54,
+            528.7,
+            41,
+            "right",
+            "33 m"
+          ],
+          [
+            47.74,
+            574,
+            32,
+            "left",
+            "12 m"
+          ],
+          [
+            50.57,
+            607.3,
+            52,
+            "clear",
+            ""
+          ],
+          [
+            51.59,
+            622.5,
+            57,
+            "left",
+            "46 m"
+          ],
+          [
+            56.02,
+            683.4,
+            39,
+            "clear",
+            ""
+          ],
+          [
+            57.41,
+            698.9,
+            43,
+            "jump",
+            "34+ km/h 31 M"
+          ],
+          [
+            59.72,
+            729.1,
+            48,
+            "clear",
+            ""
+          ],
+          [
+            65.26,
+            813.5,
+            54,
+            "right",
+            "43 m"
+          ],
+          [
+            67.51,
+            847.2,
+            54,
+            "right",
+            "9 m 煞車"
+          ],
+          [
+            68.49,
+            861.6,
+            47,
+            "right",
+            "45 km/h"
+          ],
+          [
+            70.34,
+            880.4,
+            36,
+            "clear",
+            ""
+          ]
+        ],
+        "daily": {
+          "date": "2026-12-21",
+          "target": 82.20961426693867,
+          "best": 78.71280245240992,
+          "won": true,
+          "delta": -3.497,
+          "beat": true
+        },
+        "clock": "1:18.713",
+        "splits": [
+          13.616843362392746,
+          22.062041984702553,
+          30.11022923620869,
+          39.61627704786211,
+          47.859647613831456,
+          56.987900493054056,
+          67.83107169661925,
+          78.71280245240992
+        ],
+        "leader": [
+          0.216,
+          0.403,
+          1.49,
+          3.139,
+          4.384,
+          5.648,
+          5.99,
+          7.135
+        ],
+        "place": 7,
+        "riders": 16,
+        "medal": 2,
+        "best": 78.71280245240992,
+        "crashes": 0,
+        "brushes": 0,
+        "maxSpeed": 61.9,
+        "style": [
+          "nohand",
+          "nohand",
+          "nohand"
+        ],
+        "landings": [
+          [
+            392,
+            0.96,
+            "clean"
+          ],
+          [
+            746,
+            1.27,
+            "clean"
+          ],
+          [
+            927,
+            1.1,
+            "clean"
+          ]
+        ],
+        "hits": [],
+        "passed": true,
+        "screen": "results",
+        "done": true
+      },
+      {
+        "device": "pad",
+        "mode": "reload",
+        "course": "Cerro Alegre",
+        "section": 0,
+        "beginner": false,
+        "seed": 0,
+        "lag": 0.155,
+        "rate": 1,
+        "samples": 2,
+        "corrections": 0,
+        "maxContacts": 0,
+        "maxSkid": 0,
+        "maxPreload": 0,
+        "inputs": {
+          "pedal": 2
+        },
+        "presses": {},
+        "time": 2.1583333333333283,
+        "s": 0.0032374450808008086,
+        "camera": "chase",
+        "countdown": [
+          3,
+          2,
+          1
+        ],
+        "assist": 0.6,
+        "dailyBest": 78.71280245240992,
+        "best": 78.71280245240992,
+        "ghostFrames": 1671,
+        "delta": 2.136,
+        "finishes": 1,
+        "passed": true,
+        "screen": "ride",
+        "done": true
+      }
+    ],
+    "replay": {
+      "at": 27.38333333333237,
+      "passed": true
+    }
+  },
+  {
+    "ok": true,
+    "console": [],
+    "errors": [],
+    "shots": [
+      "out/verification/touch/touch-0-844x390-practice-110m.jpg",
+      "out/verification/touch/touch-0-844x390-practice-375m.jpg",
+      "out/verification/touch/touch-0-844x390-practice-818m.jpg",
+      "out/verification/touch/touch-0-844x390-practice-1326m.jpg",
+      "out/verification/touch/touch-0-844x390-practice-results.jpg",
+      "out/verification/touch/touch-0-844x390-reload-ghost.jpg"
+    ],
+    "ms": 42315,
+    "passed": true,
+    "runs": [
+      {
+        "device": "touch",
+        "mode": "practice",
+        "course": "Cerro Cárcel",
+        "section": 0,
+        "beginner": false,
+        "seed": 0,
+        "lag": 0.155,
+        "rate": 4,
+        "samples": 1930,
+        "corrections": 429,
+        "maxContacts": 2,
+        "maxSkid": 0.85,
+        "maxPreload": 0.61,
+        "inputs": {
+          "steer": 1207,
+          "front": 101,
+          "pedal": 1494,
+          "rear": 2,
+          "shift": 84,
+          "grab": 40,
+          "pump": 3
+        },
+        "presses": {},
+        "time": 128.48815376174377,
+        "s": 1716.379307191797,
+        "camera": "helmet",
+        "intro": true,
+        "countdown": [
+          3,
+          2,
+          1
+        ],
+        "assist": 0.6,
+        "notes": [
+          [
+            17.38,
+            240.4,
+            55,
+            "right",
+            "44 m"
+          ],
+          [
+            22.52,
+            297.6,
+            29,
+            "left",
+            "20 m"
+          ],
+          [
+            26.92,
+            342.2,
+            45,
+            "jump",
+            "36+ km/h 31 M"
+          ],
+          [
+            29.19,
+            373.1,
+            49,
+            "clear",
+            ""
+          ],
+          [
+            34.12,
+            442.3,
+            54,
+            "right",
+            "43 m"
+          ],
+          [
+            38.72,
+            497.9,
+            33,
+            "left",
+            "17 m"
+          ],
+          [
+            41.92,
+            530.6,
+            40,
+            "clear",
+            ""
+          ],
+          [
+            44.06,
+            556.3,
+            50,
+            "right",
+            "40 m"
+          ],
+          [
+            48.66,
+            612.2,
+            37,
+            "left",
+            "19 m"
+          ],
+          [
+            52.46,
+            657.4,
+            43,
+            "clear",
+            ""
+          ],
+          [
+            60.59,
+            784.4,
+            62,
+            "jump",
+            "42+ km/h 43 M"
+          ],
+          [
+            63.26,
+            827.7,
+            52,
+            "clear",
+            ""
+          ],
+          [
+            70.05,
+            943,
+            68,
+            "left",
+            "54 m"
+          ],
+          [
+            75.12,
+            1021.6,
+            48,
+            "clear",
+            ""
+          ],
+          [
+            78.32,
+            1065.5,
+            51,
+            "left",
+            "40 m"
+          ],
+          [
+            82.59,
+            1122.4,
+            49,
+            "clear",
+            ""
+          ],
+          [
+            82.78,
+            1125,
+            49,
+            "left",
+            "39 m"
+          ],
+          [
+            88.45,
+            1193.8,
+            44,
+            "right then left",
+            "34 m"
+          ],
+          [
+            91.65,
+            1234.6,
+            44,
+            "right then left",
+            "22 km/h BRAKE"
+          ],
+          [
+            91.98,
+            1238.4,
+            41,
+            "left then right",
+            "10 m BRAKE"
+          ],
+          [
+            92.38,
+            1242.2,
+            30,
+            "left then right",
+            "7 m"
+          ],
+          [
+            92.86,
+            1245.5,
+            24,
+            "left then right",
+            "3 m BRAKE"
+          ],
+          [
+            92.98,
+            1246.4,
+            22,
+            "left then right",
+            "2 m"
+          ],
+          [
+            94.52,
+            1255.5,
+            23,
+            "right",
+            "1 m"
+          ],
+          [
+            96.53,
+            1272.3,
+            35,
+            "clear",
+            ""
+          ],
+          [
+            97.98,
+            1287.8,
+            42,
+            "right",
+            "33 m"
+          ],
+          [
+            102.58,
+            1343.1,
+            45,
+            "clear",
+            ""
+          ],
+          [
+            108.58,
+            1428.6,
+            51,
+            "left",
+            "40 m"
+          ],
+          [
+            112.72,
+            1487.7,
+            52,
+            "jump",
+            "34+ km/h 37 M"
+          ],
+          [
+            115.12,
+            1524.1,
+            55,
+            "clear",
+            ""
+          ],
+          [
+            122.85,
+            1640.1,
+            59,
+            "right",
+            "46 m"
+          ],
+          [
+            122.92,
+            1641.1,
+            49,
+            "clear",
+            ""
+          ],
+          [
+            123.45,
+            1648.3,
+            48,
+            "right",
+            "38 m"
+          ],
+          [
+            127.72,
+            1705.8,
+            50,
+            "clear",
+            ""
+          ]
+        ],
+        "daily": {
+          "date": "2026-12-21",
+          "target": 134.81530294929547,
+          "best": 128.48815376174377,
+          "won": true,
+          "delta": -6.327,
+          "beat": true
+        },
+        "clock": "2:08.488",
+        "splits": [
+          13.77740439216921,
+          23.90142847636009,
+          32.9695818081875,
+          43.283445371612615,
+          55.4965680400254,
+          76.25498302942171,
+          88.70683837247,
+          99.40912198811982,
+          111.06745093983542,
+          119.36659757716355,
+          128.48815376174377
+        ],
+        "leader": [
+          0.381,
+          2.25,
+          2.987,
+          5.318,
+          7.695,
+          8.654,
+          9.635,
+          11.167,
+          11.71,
+          11.798,
+          11.908
+        ],
+        "place": 8,
+        "riders": 16,
+        "medal": 1,
+        "best": 128.48815376174377,
+        "crashes": 0,
+        "brushes": 0,
+        "maxSpeed": 75.4,
+        "style": [
+          "nohand",
+          "nohand",
+          "tailwhip",
+          "nohand",
+          "nohand",
+          "nohand",
+          "nohand",
+          "nohand"
+        ],
+        "landings": [
+          [
+            162,
+            1.32,
+            "heavy"
+          ],
+          [
+            390,
+            1.27,
+            "clean"
+          ],
+          [
+            847,
+            1.4,
+            "clean"
+          ],
+          [
+            1107,
+            1.18,
+            "heavy"
+          ],
+          [
+            1529,
+            0.35,
+            "clean"
+          ],
+          [
+            1557,
+            1.21,
+            "heavy"
+          ],
+          [
+            1641,
+            1.07,
+            "heavy"
+          ],
+          [
+            1678,
+            0.61,
+            "clean"
+          ]
+        ],
+        "hits": [],
+        "passed": true,
+        "screen": "results",
+        "done": true
+      },
+      {
+        "device": "touch",
+        "mode": "reload",
+        "course": "Cerro Cárcel",
+        "section": 0,
+        "beginner": false,
+        "seed": 0,
+        "lag": 0.155,
+        "rate": 4,
+        "samples": 2,
+        "corrections": 0,
+        "maxContacts": 1,
+        "maxSkid": 0,
+        "maxPreload": 0,
+        "inputs": {
+          "pedal": 2
+        },
+        "presses": {},
+        "time": 2.1583333333333283,
+        "s": 0.02899543845366187,
+        "camera": "helmet",
+        "countdown": [
+          3,
+          2,
+          1
+        ],
+        "assist": 0.6,
+        "dailyBest": 128.48815376174377,
+        "best": 128.48815376174377,
+        "ghostFrames": 2766,
+        "delta": 2.055,
+        "finishes": 1,
+        "passed": true,
+        "screen": "ride",
+        "done": true
+      }
+    ],
+    "replay": {
+      "at": 10.241666666666678,
+      "passed": true
+    }
+  }
+]

@@ -1,0 +1,61 @@
+﻿Steering 150 ms tap. Time to 50% and heading after 400 ms
+6 m/s 42 ms 8.5°
+12 m/s 42 ms 4.1°
+18 m/s 42 ms 2.6°
+24 m/s 42 ms 1.9°
+Cerro Cárcel assist 0.6 trials 80
+hold pedal finished 1/1 time 151.9 presses 0 crashes 7 brushes 22
+at 1716 [
+  [ 1234, 'scrape' ],
+  [ 1236, 'scrape' ],
+  [ 1252, 'wall' ],
+  [ 1252, 'scrape' ],
+  [ 1253, 'scrape' ],
+  [ 1265, 'scrape' ],
+  [ 1268, 'scrape' ],
+  [ 1337, 'scrape' ],
+  [ 1374, 'car' ],
+  [ 1493, 'scrape' ]
+]
+late taps finished 80/80 time 130.9 presses 104.9 crashes 4.4 brushes 2.9
+react finished 80/80 time 119.2 presses 110.6 crashes 0.1 brushes 2.3
+anticipate finished 80/80 time 127.4 presses 199.7 crashes 0.1 brushes 0.7
+┌─────────┬───────────────┬───────┬──────┬──────┬────────────┬─────────┐
+│ (index) │ option        │ gain  │ safe │ fast │ missedLine │ crashes │
+├─────────┼───────────────┼───────┼──────┼──────┼────────────┼─────────┤
+│ 0       │ 'stairs 195'  │ 0.483 │ 0    │ 19   │ 0          │ 0       │
+│ 1       │ 'stairs 1279' │ 0.124 │ 0    │ 0    │ 0          │ 0       │
+│ 2       │ 'cut 477'     │ 0.317 │ 0    │ 1    │ 2          │ 0       │
+│ 3       │ 'cut 510'     │ 0.283 │ 0    │ 2    │ 4          │ 0       │
+│ 4       │ 'cut 591'     │ 0.325 │ 0    │ 0    │ 15         │ 0       │
+│ 5       │ 'cut 628'     │ 0.3   │ 0    │ 3    │ 2          │ 0       │
+│ 6       │ 'cut 989'     │ 0.2   │ 0    │ 0    │ 1          │ 0       │
+│ 7       │ 'wall 1308'   │ 0.507 │ 0    │ 9    │ 0          │ 0       │
+└─────────┴───────────────┴───────┴──────┴──────┴────────────┴─────────┘
+Cerro Alegre assist 0.6 trials 80
+hold pedal finished 1/1 time 97.5 presses 0 crashes 6 brushes 18
+at 993 [
+  [ 478, 'scrape' ],
+  [ 510, 'scrape' ],
+  [ 512, 'scrape' ],
+  [ 568, 'wall' ],
+  [ 570, 'scrape' ],
+  [ 574, 'scrape' ],
+  [ 627, 'van' ],
+  [ 680, 'scrape' ],
+  [ 875, 'wall' ],
+  [ 880, 'scrape' ]
+]
+late taps finished 80/80 time 81.8 presses 63.1 crashes 2.4 brushes 6.3
+react finished 80/80 time 74.1 presses 59.7 crashes 0.2 brushes 2.5
+anticipate finished 80/80 time 79.2 presses 115.8 crashes 0.2 brushes 0.3
+┌─────────┬──────────────┬───────┬──────┬──────┬────────────┬─────────┐
+│ (index) │ option       │ gain  │ safe │ fast │ missedLine │ crashes │
+├─────────┼──────────────┼───────┼──────┼──────┼────────────┼─────────┤
+│ 0       │ 'stairs 196' │ 0.083 │ 0    │ 11   │ 0          │ 0       │
+│ 1       │ 'stairs 543' │ 0.183 │ 0    │ 8    │ 0          │ 0       │
+│ 2       │ 'cut 313'    │ 0.225 │ 0    │ 0    │ 4          │ 0       │
+│ 3       │ 'cut 660'    │ 0.201 │ 0    │ 22   │ 3          │ 0       │
+│ 4       │ 'cut 858'    │ 0.333 │ 0    │ 1    │ 3          │ 0       │
+│ 5       │ 'wall 571'   │ 0.058 │ 0    │ 11   │ 0          │ 0       │
+└─────────┴──────────────┴───────┴──────┴──────┴────────────┴─────────┘

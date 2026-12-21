@@ -1,0 +1,437 @@
+{
+  "ok": true,
+  "steps": [
+    {
+      "ms": 596
+    },
+    {
+      "ms": 82
+    },
+    {
+      "ms": 62
+    },
+    {
+      "ms": 514
+    },
+    {
+      "ms": 1
+    },
+    {
+      "ms": 45006
+    },
+    {
+      "ms": 45015
+    },
+    {
+      "ms": 32324
+    },
+    {
+      "ms": 1476
+    },
+    {
+      "ms": 13,
+      "result": {
+        "summary": {
+          "finished": true,
+          "frames": 7429,
+          "elapsedSec": 123.812,
+          "fps": 60,
+          "ms": {
+            "median": 16.6,
+            "p90": 17.6,
+            "p95": 17.9,
+            "p99": 18.5,
+            "max": 27.1
+          },
+          "cpu": {
+            "median": 0.9,
+            "p90": 1.3,
+            "p95": 1.4,
+            "p99": 1.7,
+            "max": 7.9
+          },
+          "calls": {
+            "median": 201,
+            "p90": 224,
+            "p95": 228,
+            "p99": 234,
+            "max": 241
+          },
+          "triangles": {
+            "median": 918562,
+            "p90": 1000429,
+            "p95": 1017930,
+            "p99": 1044158,
+            "max": 1084195
+          },
+          "sections": [
+            {
+              "name": "Cerro Cárcel",
+              "frames": 804,
+              "p95": 18,
+              "p99": 18.6,
+              "worst": 27.1,
+              "maxTriangles": 1051174,
+              "maxCalls": 224
+            },
+            {
+              "name": "Escalera Bocaccio",
+              "frames": 537,
+              "p95": 18.1,
+              "p99": 18.6,
+              "worst": 24.8,
+              "maxTriangles": 998332,
+              "maxCalls": 227
+            },
+            {
+              "name": "Manzano",
+              "frames": 540,
+              "p95": 18,
+              "p99": 18.4,
+              "worst": 20.5,
+              "maxTriangles": 1007648,
+              "maxCalls": 232
+            },
+            {
+              "name": "José Joaquín Pérez",
+              "frames": 565,
+              "p95": 17.8,
+              "p99": 18.3,
+              "worst": 18.7,
+              "maxTriangles": 1053479,
+              "maxCalls": 235
+            },
+            {
+              "name": "Carlos Lyon",
+              "frames": 681,
+              "p95": 17.7,
+              "p99": 18.2,
+              "worst": 18.6,
+              "maxTriangles": 992574,
+              "maxCalls": 241
+            },
+            {
+              "name": "Ricardo Cumming",
+              "frames": 1226,
+              "p95": 17.8,
+              "p99": 18.4,
+              "worst": 23.3,
+              "maxTriangles": 1053234,
+              "maxCalls": 226
+            },
+            {
+              "name": "Plaza Bismarck",
+              "frames": 741,
+              "p95": 17.9,
+              "p99": 18.2,
+              "worst": 21.6,
+              "maxTriangles": 1051036,
+              "maxCalls": 215
+            },
+            {
+              "name": "Aquiles Reed",
+              "frames": 623,
+              "p95": 17.9,
+              "p99": 18.6,
+              "worst": 23.5,
+              "maxTriangles": 874521,
+              "maxCalls": 197
+            },
+            {
+              "name": "Atahualpa",
+              "frames": 670,
+              "p95": 18,
+              "p99": 18.5,
+              "worst": 23.1,
+              "maxTriangles": 969794,
+              "maxCalls": 213
+            },
+            {
+              "name": "Plaza El Descanso",
+              "frames": 498,
+              "p95": 18,
+              "p99": 18.8,
+              "worst": 25.2,
+              "maxTriangles": 1036270,
+              "maxCalls": 198
+            },
+            {
+              "name": "Plaza Aníbal Pinto",
+              "frames": 544,
+              "p95": 17.9,
+              "p99": 18.7,
+              "worst": 19.3,
+              "maxTriangles": 1084195,
+              "maxCalls": 180
+            }
+          ],
+          "over20": 20,
+          "slowest": [
+            {
+              "section": 0,
+              "ms": 27.100000023841858,
+              "cpu": 1,
+              "s": 5.765091610158,
+              "calls": 205,
+              "triangles": 908734,
+              "programs": 41,
+              "air": false,
+              "pitch": -0.1
+            },
+            {
+              "section": 9,
+              "ms": 25.200000047683716,
+              "cpu": 0.6000000238418579,
+              "s": 1542.124733893994,
+              "calls": 159,
+              "triangles": 878366,
+              "programs": 41,
+              "air": true,
+              "pitch": 0
+            },
+            {
+              "section": 9,
+              "ms": 24.899999976158142,
+              "cpu": 0.7999999523162842,
+              "s": 1528.23178002089,
+              "calls": 162,
+              "triangles": 853963,
+              "programs": 41,
+              "air": true,
+              "pitch": 0
+            },
+            {
+              "section": 1,
+              "ms": 24.799999952316284,
+              "cpu": 1,
+              "s": 270.273802637822,
+              "calls": 201,
+              "triangles": 888110,
+              "programs": 41,
+              "air": false,
+              "pitch": -0.3
+            },
+            {
+              "section": 9,
+              "ms": 24.299999952316284,
+              "cpu": 0.6999999284744263,
+              "s": 1548.552396905806,
+              "calls": 157,
+              "triangles": 863318,
+              "programs": 41,
+              "air": true,
+              "pitch": -0.2
+            },
+            {
+              "section": 0,
+              "ms": 24.100000023841858,
+              "cpu": 1.399999976158142,
+              "s": 56.45010582514269,
+              "calls": 189,
+              "triangles": 911753,
+              "programs": 41,
+              "air": false,
+              "pitch": -0.2
+            },
+            {
+              "section": 7,
+              "ms": 23.5,
+              "cpu": 0.7000000476837158,
+              "s": 1290.4475265225415,
+              "calls": 172,
+              "triangles": 738827,
+              "programs": 41,
+              "air": false,
+              "pitch": -0.1
+            },
+            {
+              "section": 5,
+              "ms": 23.299999952316284,
+              "cpu": 1.7000000476837158,
+              "s": 780.3392519143014,
+              "calls": 215,
+              "triangles": 969015,
+              "programs": 41,
+              "air": false,
+              "pitch": -0.1
+            }
+          ]
+        },
+        "state": {
+          "line": 0,
+          "s": 1716.379307191797,
+          "x": -0.003774991462459515,
+          "y": 29,
+          "time": 123.81644634313254,
+          "start": 0,
+          "nextSplit": 11,
+          "splits": [
+            13.403396854609284,
+            22.350473569561032,
+            31.364011176810816,
+            40.772118461921025,
+            52.11923285973338,
+            72.56528010934882,
+            84.91086117549017,
+            95.2885517099464,
+            106.46512464359128,
+            114.76340638447786,
+            123.81644634313254
+          ],
+          "speed": 13.728547460754967,
+          "yaw": 2.168121905092818,
+          "pitch": -5.587718930965298e-20,
+          "bodyPitch": -5.587718930965298e-20,
+          "lean": -0.010285510586167128,
+          "steer": -0.007043797881251835,
+          "gaze": 2.4576792960049224e-13,
+          "grounded": true,
+          "surface": "cobble",
+          "skid": 0,
+          "slide": 0.0009201822344741497,
+          "front": 1,
+          "rear": 0,
+          "pedal": 0,
+          "crank": 798.6672774908031,
+          "wheel": 4765.501459994816,
+          "shift": -0.46,
+          "preload": 0,
+          "compression": 0.03866886093620813,
+          "crouch": 0.03906098722067566,
+          "frontWheel": 4765.501459994816,
+          "rearWheel": 4784.243269806667,
+          "frontRoll": 13.728547460754967,
+          "rearRoll": 13.728547460754967,
+          "rebound": 0.15349999977465173,
+          "lastGrade": 0,
+          "stuck": 0,
+          "frontSlide": 3.499477759055164e-163,
+          "airTime": 0,
+          "crash": "",
+          "crashTime": 0,
+          "finished": true,
+          "vy": 0,
+          "flightSpeed": 13.784394635358714,
+          "heading": 2.168121905092818,
+          "airHeight": 0,
+          "wobble": 0,
+          "launch": 1670.0481239253297,
+          "landing": "clean",
+          "buffer": 0,
+          "events": [
+            {
+              "type": "finish",
+              "time": 123.81644634313254
+            }
+          ],
+          "lip": null,
+          "catchPose": null,
+          "trick": "",
+          "trickPhase": 0,
+          "width": 11.554803344636547,
+          "side": 0,
+          "scrape": 0,
+          "light": 3.1341129071641776e-85,
+          "inside": 0,
+          "crowd": 1,
+          "dog": 0,
+          "contactTime": -123.81666666671127,
+          "touchdown": {
+            "time": 121.04166666670906,
+            "impact": 5.504634064304128,
+            "s": 1678.420609859461,
+            "x": -0.29230046513791075,
+            "y": 29.03293321234432
+          },
+          "contact": null,
+          "crashes": 0,
+          "brushes": 0,
+          "nearFinish": 1,
+          "dogSide": 0,
+          "crowdSide": 0,
+          "stepDepth": 0.46,
+          "countdown": 0,
+          "onKerb": false,
+          "takeoffSpeed": 13.784394812707358,
+          "takeoffY": 30.679992280376272,
+          "peakAir": 4.832349501043179,
+          "runout": 0
+        },
+        "audio": {
+          "status": "running",
+          "preparationMs": 65.60000002384186,
+          "time": 124.10133333333333,
+          "sampleRate": 48000,
+          "screen": "runout",
+          "camera": "chase",
+          "doppler": 1,
+          "peak": 0.2963036000728607,
+          "rms": 0.08725002445220592,
+          "volume": 0.7599999904632568,
+          "music": 0.357960969209671,
+          "active": 19,
+          "cues": {
+            "start": 1,
+            "supporterHorn": 7,
+            "bark": 5,
+            "cowbell": 21,
+            "jump": 10,
+            "land": 10,
+            "split": 10,
+            "kerb": 5,
+            "finish": 1
+          },
+          "levels": {
+            "wind": 0.11165103871922669,
+            "crowd": 0.41500000000000004,
+            "applause": 0.655,
+            "slipstream": 0.00013199701995033798,
+            "planks": 0,
+            "hub": 0.25,
+            "dirt": 0,
+            "gravel": 0.07693306130225243,
+            "skid": 0.0005898767924520597,
+            "asphalt": 0.11715806192600155,
+            "stairs": 0,
+            "seams": 0,
+            "brake": 0.08945293524545642,
+            "cobble": 0.3736748691823689,
+            "roof": 0
+          },
+          "echoes": [
+            0,
+            0.00002933418727479875,
+            0,
+            0
+          ]
+        },
+        "memory": {
+          "line": 0,
+          "light": "dusk",
+          "city": {
+            "lamps": 76,
+            "trees": {
+              "near": 378,
+              "far": 4223
+            },
+            "total": 8676,
+            "mapped": 2017,
+            "spectators": 357
+          },
+          "geometries": 855,
+          "textures": 31,
+          "programs": 42,
+          "resolution": [
+            1920,
+            1080
+          ],
+          "moving": 2048
+        }
+      }
+    }
+  ],
+  "console": [],
+  "errors": [],
+  "shots": [],
+  "ms": 126560
+}

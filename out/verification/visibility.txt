@@ -1,0 +1,28 @@
+﻿Cerro Cárcel 364 static meshes, 1365159 triangles
+693976 downward rays, 0 protrusions over 64 mm
+chase safe 15161 frames, 0 camera, rider or hub occlusions, 0 head and torso together, 0 crashes
+Affected frames { camera: 0, body: 0, hub: 0, tread: 1652, crop: 0 }
+chase attack 14859 frames, 0 camera, rider or hub occlusions, 0 head and torso together, 0 crashes
+Affected frames { camera: 0, body: 0, hub: 0, tread: 1342, crop: 0 }
+chase sprint 13991 frames, 0 camera, rider or hub occlusions, 0 head and torso together, 0 crashes
+Affected frames { camera: 0, body: 0, hub: 0, tread: 1296, crop: 0 }
+auto safe 15353 frames, 0 camera, rider or hub occlusions, 0 head and torso together, 0 crashes
+Affected frames { camera: 0, body: 0, hub: 0, tread: 1715, crop: 0 }
+auto attack 15051 frames, 0 camera, rider or hub occlusions, 0 head and torso together, 0 crashes
+Affected frames { camera: 0, body: 0, hub: 0, tread: 1409, crop: 0 }
+auto sprint 14183 frames, 0 camera, rider or hub occlusions, 0 head and torso together, 0 crashes
+Affected frames { camera: 0, body: 0, hub: 0, tread: 1372, crop: 0 }
+Cerro Alegre 246 static meshes, 1013685 triangles
+364726 downward rays, 0 protrusions over 64 mm
+chase safe 9369 frames, 0 camera, rider or hub occlusions, 0 head and torso together, 0 crashes
+Affected frames { camera: 0, body: 0, hub: 0, tread: 1410, crop: 0 }
+chase attack 9236 frames, 0 camera, rider or hub occlusions, 0 head and torso together, 0 crashes
+Affected frames { camera: 0, body: 0, hub: 0, tread: 1124, crop: 0 }
+chase sprint 8591 frames, 0 camera, rider or hub occlusions, 0 head and torso together, 0 crashes
+Affected frames { camera: 0, body: 0, hub: 0, tread: 1055, crop: 0 }
+auto safe 9561 frames, 0 camera, rider or hub occlusions, 0 head and torso together, 0 crashes
+Affected frames { camera: 0, body: 0, hub: 0, tread: 1100, crop: 0 }
+auto attack 9428 frames, 0 camera, rider or hub occlusions, 0 head and torso together, 0 crashes
+Affected frames { camera: 0, body: 0, hub: 0, tread: 795, crop: 0 }
+auto sprint 8783 frames, 0 camera, rider or hub occlusions, 0 head and torso together, 0 crashes
+Affected frames { camera: 0, body: 0, hub: 0, tread: 756, crop: 0 }
