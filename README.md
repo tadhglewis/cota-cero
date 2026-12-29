@@ -20,6 +20,8 @@
 
 ## First ride
 
+`dist/` isn't kept in this repository. Build it first with `npm ci && npm run build`.
+
 Open **`dist/index.html`** in a modern browser with hardware acceleration and WebGL 2. It is a single offline file with the game, three.js, map, shaders, procedural painting worker and interface inside. No login or asset server is needed.
 
 For development, with the supplied dependencies installed, run `npm run serve` in this folder and visit [the local game](http://127.0.0.1:5173/). This serves the native modules and import map. `npm run build` rebuilds the offline file with Rollup and terser in process. `npm test` runs the logic and geometry checks in Node. Development and verification used Node 22.14 and three.js 0.180.0.
